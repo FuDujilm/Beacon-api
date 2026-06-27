@@ -1,0 +1,960 @@
+import { StrictMode, useEffect, useMemo, useState } from "react";
+import { createRoot } from "react-dom/client";
+import { Clock3, Database, FileCheck2, RefreshCw, Search, ShieldCheck, Trash2 } from "lucide-react";
+import "./styles.css";
+
+type FeedItem = {
+  id: string;
+  content_type: string;
+  title: string;
+  province: string | null;
+  city: string | null;
+  summary: string | null;
+  source_id: string | null;
+  source_name: string;
+  source_url: string;
+  exam_level: string | null;
+  is_expired: boolean;
+  tags: string[];
+  published_at: string | null;
+  fetched_at: string;
+};
+
+type ApiResponse<T> = {
+  code: number;
+  message: string;
+  data: T;
+};
+
+type PageData<T> = {
+  items: T[];
+  total: number;
+  page: number;
+  page_size: number;
+};
+
+type ExamSourceItem = {
+  id: string;
+  name: string;
+  url: string;
+  source_type: string;
+  content_type: string;
+  province: string | null;
+  city: string | null;
+  organization: string | null;
+  enabled: boolean;
+  parser_key: string;
+  last_synced_at: string | null;
+  last_error: string | null;
+};
+
+type SyncResult = {
+  source_id: string;
+  fetched_count: number;
+  inserted_count: number;
+  updated_count: number;
+  ignored_count: number;
+};
+
+type AdminEventItem = {
+  id: string;
+  content_type: string;
+  title: string;
+  province: string | null;
+  city: string | null;
+  summary: string | null;
+  source_id: string | null;
+  source_name: string;
+  source_url: string;
+  exam_level: string | null;
+  is_expired: boolean;
+  review_status: string;
+  confidence: number;
+  tags: string[];
+  published_at: string | null;
+  fetched_at: string;
+  updated_at: string;
+};
+
+type LlmSettings = {
+  api_base_url: string;
+  model: string;
+  api_key_configured: boolean;
+};
+
+type TestLlmResult = {
+  success: boolean;
+  message: string;
+  content_type: string | null;
+  summary: string | null;
+};
+
+const contentTypes = [
+  { value: "", label: "全部" },
+  { value: "exam_info", label: "考试资讯" },
+  { value: "license_renewal", label: "换发证通知" },
+  { value: "policy", label: "政策公告" },
+  { value: "activity", label: "活动通知" },
+  { value: "other", label: "其他" }
+];
+
+const adminToken = "change-me-admin-token";
+
+type ViewKey = "feed" | "sources" | "review" | "llm" | "audit";
+
+function App() {
+  const [view, setView] = useState<ViewKey>("feed");
+
+  const navItems: Array<{ key: ViewKey; label: string }> = [
+    { key: "feed", label: "资讯流" },
+    { key: "sources", label: "来源配置" },
+    { key: "review", label: "审核队列" },
+    { key: "llm", label: "LLM 配置" },
+    { key: "audit", label: "审计日志" }
+  ];
+
+  return (
+    <main className="shell">
+      <aside className="sidebar">
+        <div className="brand">
+          <ShieldCheck size={22} />
+          <span>Beacon Admin</span>
+        </div>
+        <nav>
+          {navItems.map((item) => (
+            <button
+              key={item.key}
+              className={view === item.key ? "active" : ""}
+              onClick={() => setView(item.key)}
+              type="button"
+            >
+              {item.label}
+            </button>
+          ))}
+        </nav>
+      </aside>
+
+      {view === "feed" ? <FeedView /> : null}
+      {view === "sources" ? <SourcesView /> : null}
+      {view === "review" ? <ReviewView /> : null}
+      {view === "llm" ? <LlmSettingsView /> : null}
+      {view === "audit" ? <AuditView /> : null}
+    </main>
+  );
+}
+
+function FeedView() {
+  const [type, setType] = useState("");
+  const [province, setProvince] = useState("");
+  const [sourceId, setSourceId] = useState("");
+  const [examLevel, setExamLevel] = useState("");
+  const [tag, setTag] = useState("");
+  const [keyword, setKeyword] = useState("");
+  const [sources, setSources] = useState<ExamSourceItem[]>([]);
+  const [items, setItems] = useState<FeedItem[]>([]);
+  const [total, setTotal] = useState(0);
+  const [loading, setLoading] = useState(false);
+  const [deletingId, setDeletingId] = useState<string | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  const query = useMemo(() => {
+    const params = new URLSearchParams({ page: "1", page_size: "20" });
+    if (type) params.set("type", type);
+    if (province.trim()) params.set("province", province.trim());
+    if (sourceId) params.set("source_id", sourceId);
+    if (examLevel) params.set("exam_level", examLevel);
+    if (tag.trim()) params.set("tag", tag.trim());
+    if (keyword.trim()) params.set("q", keyword.trim());
+    return params.toString();
+  }, [type, province, sourceId, examLevel, tag, keyword]);
+
+  async function loadFeed() {
+    setLoading(true);
+    setError(null);
+
+    try {
+      const response = await fetch(`/api/v1/discovery/feed?${query}`);
+      const payload = (await response.json()) as ApiResponse<PageData<FeedItem>>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "加载失败");
+      }
+      setItems(payload.data.items);
+      setTotal(payload.data.total);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "加载失败");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function loadSourcesForFilter() {
+    try {
+      const response = await fetch("/api/v1/admin/discovery/exam-sources", {
+        headers: { Authorization: `Bearer ${adminToken}` }
+      });
+      const payload = (await response.json()) as ApiResponse<ExamSourceItem[]>;
+      if (response.ok && payload.code === 0) {
+        setSources(payload.data);
+      }
+    } catch {
+      setSources([]);
+    }
+  }
+
+  async function deleteFeedItem(item: FeedItem) {
+    if (!window.confirm(`确定删除「${item.title}」吗？删除后不会出现在资讯流和审核队列。`)) {
+      return;
+    }
+
+    setDeletingId(item.id);
+    setError(null);
+    setMessage(null);
+    try {
+      const response = await fetch(`/api/v1/admin/discovery/events/${item.id}`, {
+        method: "DELETE",
+        headers: { Authorization: `Bearer ${adminToken}` }
+      });
+      const payload = (await response.json()) as ApiResponse<null>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "删除失败");
+      }
+      setMessage(`${item.title} 已删除`);
+      await loadFeed();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "删除失败");
+    } finally {
+      setDeletingId(null);
+    }
+  }
+
+  useEffect(() => {
+    loadFeed();
+  }, [query]);
+
+  useEffect(() => {
+    loadSourcesForFilter();
+  }, []);
+
+  return (
+    <section className="workspace">
+      <header className="topbar">
+        <div>
+          <h1>发现资讯流</h1>
+          <p>按资讯类型和地区查看已审核发布的无线电相关资讯。</p>
+        </div>
+        <button className="iconButton" onClick={loadFeed} disabled={loading} title="刷新">
+          <RefreshCw size={18} />
+        </button>
+      </header>
+
+      <section className="toolbar">
+        <label>
+          类型
+          <select value={type} onChange={(event) => setType(event.target.value)}>
+            {contentTypes.map((item) => (
+              <option key={item.value} value={item.value}>
+                {item.label}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          地区
+          <input
+            value={province}
+            onChange={(event) => setProvince(event.target.value)}
+            placeholder="四川省 / 北京市"
+          />
+        </label>
+        <label>
+          发布源
+          <select value={sourceId} onChange={(event) => setSourceId(event.target.value)}>
+            <option value="">全部来源</option>
+            {sources.map((source) => (
+              <option key={source.id} value={source.id}>
+                {source.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          考试类别
+          <select value={examLevel} onChange={(event) => setExamLevel(event.target.value)}>
+            <option value="">全部类别</option>
+            <option value="A">A 类</option>
+            <option value="B">B 类</option>
+            <option value="C">C 类</option>
+          </select>
+        </label>
+        <label>
+          标签
+          <input
+            value={tag}
+            onChange={(event) => setTag(event.target.value)}
+            placeholder="CRAC / 重庆市 / 考试资讯"
+          />
+        </label>
+        <label className="search">
+          关键词
+          <span>
+            <Search size={16} />
+            <input
+              value={keyword}
+              onChange={(event) => setKeyword(event.target.value)}
+              placeholder="标题或摘要"
+            />
+          </span>
+        </label>
+      </section>
+
+      {message ? <div className="notice">{message}</div> : null}
+      {error ? <div className="error">{error}</div> : null}
+
+      <section className="summary">
+        <strong>{total}</strong>
+        <span>条已发布资讯</span>
+      </section>
+
+      <div className="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>标题</th>
+              <th>类型</th>
+              <th>标签</th>
+              <th>地区</th>
+              <th>来源</th>
+              <th>抓取时间</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            {loading ? (
+              <tr>
+                <td colSpan={7}>加载中...</td>
+              </tr>
+            ) : items.length === 0 ? (
+              <tr>
+                <td colSpan={7}>暂无数据</td>
+              </tr>
+            ) : (
+              items.map((item) => (
+                <tr key={item.id}>
+                  <td>
+                    <a href={item.source_url} target="_blank" rel="noreferrer">
+                      {item.title}
+                    </a>
+                    {item.summary ? <small>{item.summary}</small> : null}
+                  </td>
+                  <td>
+                    {contentTypes.find((entry) => entry.value === item.content_type)?.label ??
+                      item.content_type}
+                  </td>
+                  <td>
+                    <TagList tags={item.tags} />
+                  </td>
+                  <td>{[item.province, item.city].filter(Boolean).join(" / ") || "全国"}</td>
+                  <td>{item.source_name}</td>
+                  <td>{new Date(item.fetched_at).toLocaleString()}</td>
+                  <td>
+                    <button
+                      className="iconButton danger"
+                      onClick={() => deleteFeedItem(item)}
+                      disabled={deletingId === item.id}
+                      title="删除"
+                      type="button"
+                    >
+                      <Trash2 size={16} />
+                    </button>
+                  </td>
+                </tr>
+              ))
+            )}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
+function TagList({ tags }: { tags: string[] }) {
+  if (!tags.length) {
+    return <span className="emptyText">-</span>;
+  }
+
+  return (
+    <div className="tagList">
+      {tags.map((tag) => (
+        <span className="tagPill" key={tag}>
+          {tag}
+        </span>
+      ))}
+    </div>
+  );
+}
+
+function SourcesView() {
+  const [sources, setSources] = useState<ExamSourceItem[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [syncingId, setSyncingId] = useState<string | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function loadSources() {
+    setLoading(true);
+    setError(null);
+    try {
+      const response = await fetch("/api/v1/admin/discovery/exam-sources", {
+        headers: { Authorization: `Bearer ${adminToken}` }
+      });
+      const payload = (await response.json()) as ApiResponse<ExamSourceItem[]>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "来源加载失败");
+      }
+      setSources(payload.data);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "来源加载失败");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function syncSource(source: ExamSourceItem) {
+    setSyncingId(source.id);
+    setError(null);
+    setMessage(null);
+    try {
+      const response = await fetch(`/api/v1/admin/discovery/exam-sources/${source.id}/sync`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${adminToken}` }
+      });
+      const payload = (await response.json()) as ApiResponse<SyncResult>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "同步失败");
+      }
+      setMessage(
+        `${source.name} 同步完成：抓取 ${payload.data.fetched_count}，新增 ${payload.data.inserted_count}，忽略 ${payload.data.ignored_count}`
+      );
+      await loadSources();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "同步失败");
+    } finally {
+      setSyncingId(null);
+    }
+  }
+
+  useEffect(() => {
+    loadSources();
+  }, []);
+
+  return (
+    <section className="workspace">
+      <header className="topbar">
+        <div>
+          <h1>来源配置</h1>
+          <p>查看当前已接入的资讯来源和解析类型。</p>
+        </div>
+        <button className="iconButton" onClick={loadSources} disabled={loading} title="刷新">
+          <RefreshCw size={18} />
+        </button>
+      </header>
+
+      <div className="metricGrid">
+        <Metric icon={<Database size={18} />} label="已配置来源" value={sources.length.toString()} />
+        <Metric icon={<Clock3 size={18} />} label="同步能力" value="可手动触发" />
+        <Metric icon={<FileCheck2 size={18} />} label="发布策略" value="审核后发布" />
+      </div>
+
+      {message ? <div className="notice">{message}</div> : null}
+      {error ? <div className="error">{error}</div> : null}
+
+      <div className="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>名称</th>
+              <th>资讯类型</th>
+              <th>地区</th>
+              <th>请求方式</th>
+              <th>状态</th>
+              <th>上次同步</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            {loading ? (
+              <tr>
+                <td colSpan={7}>加载中...</td>
+              </tr>
+            ) : sources.length === 0 ? (
+              <tr>
+                <td colSpan={7}>暂无来源</td>
+              </tr>
+            ) : (
+              sources.map((source) => (
+                <tr key={source.id}>
+                  <td>
+                    {source.name}
+                    {source.last_error ? <small>{source.last_error}</small> : null}
+                  </td>
+                  <td>{contentTypes.find((item) => item.value === source.content_type)?.label ?? source.content_type}</td>
+                  <td>{[source.province, source.city].filter(Boolean).join(" / ") || "全国"}</td>
+                  <td>{source.source_type.toUpperCase()}</td>
+                  <td>
+                    <span className={source.enabled ? "badge" : "badge muted"}>
+                      {source.enabled ? "启用" : "禁用"}
+                    </span>
+                  </td>
+                  <td>
+                    {source.last_synced_at ? new Date(source.last_synced_at).toLocaleString() : "未同步"}
+                  </td>
+                  <td>
+                    <button
+                      className="textButton"
+                      onClick={() => syncSource(source)}
+                      disabled={!source.enabled || syncingId === source.id}
+                      type="button"
+                    >
+                      {syncingId === source.id ? "同步中..." : "同步"}
+                    </button>
+                  </td>
+                </tr>
+              ))
+            )}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
+function ReviewView() {
+  const [status, setStatus] = useState("pending");
+  const [tag, setTag] = useState("");
+  const [events, setEvents] = useState<AdminEventItem[]>([]);
+  const [total, setTotal] = useState(0);
+  const [loading, setLoading] = useState(false);
+  const [reviewingId, setReviewingId] = useState<string | null>(null);
+  const [deletingId, setDeletingId] = useState<string | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function loadEvents() {
+    setLoading(true);
+    setError(null);
+    try {
+      const params = new URLSearchParams({
+        review_status: status,
+        page: "1",
+        page_size: "50"
+      });
+      if (tag.trim()) params.set("tag", tag.trim());
+      const response = await fetch(`/api/v1/admin/discovery/events?${params.toString()}`, {
+        headers: { Authorization: `Bearer ${adminToken}` }
+      });
+      const payload = (await response.json()) as ApiResponse<PageData<AdminEventItem>>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "资讯加载失败");
+      }
+      setEvents(payload.data.items);
+      setTotal(payload.data.total);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "资讯加载失败");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function reviewEvent(id: string, reviewStatus: "approved" | "rejected") {
+    setReviewingId(id);
+    setError(null);
+    setMessage(null);
+    try {
+      const response = await fetch(`/api/v1/admin/discovery/events/${id}/review`, {
+        method: "PATCH",
+        headers: {
+          Authorization: `Bearer ${adminToken}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ review_status: reviewStatus })
+      });
+      const payload = (await response.json()) as ApiResponse<AdminEventItem>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "审核失败");
+      }
+      setMessage(`${payload.data.title} 已${reviewStatus === "approved" ? "发布" : "驳回"}`);
+      await loadEvents();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "审核失败");
+    } finally {
+      setReviewingId(null);
+    }
+  }
+
+  async function deleteEvent(event: AdminEventItem) {
+    if (!window.confirm(`确定删除「${event.title}」吗？删除后不会出现在资讯流和审核队列。`)) {
+      return;
+    }
+
+    setDeletingId(event.id);
+    setError(null);
+    setMessage(null);
+    try {
+      const response = await fetch(`/api/v1/admin/discovery/events/${event.id}`, {
+        method: "DELETE",
+        headers: { Authorization: `Bearer ${adminToken}` }
+      });
+      const payload = (await response.json()) as ApiResponse<null>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "删除失败");
+      }
+      setMessage(`${event.title} 已删除`);
+      await loadEvents();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "删除失败");
+    } finally {
+      setDeletingId(null);
+    }
+  }
+
+  useEffect(() => {
+    loadEvents();
+  }, [status, tag]);
+
+  return (
+    <section className="workspace">
+      <header className="topbar">
+        <div>
+          <h1>资讯管理</h1>
+          <p>查看同步解析后的资讯，审核通过后才会出现在公共资讯流。</p>
+        </div>
+        <button className="iconButton" onClick={loadEvents} disabled={loading} title="刷新">
+          <RefreshCw size={18} />
+        </button>
+      </header>
+
+      <section className="toolbar compact">
+        <label>
+          状态
+          <select value={status} onChange={(event) => setStatus(event.target.value)}>
+            <option value="pending">待审核</option>
+            <option value="approved">已发布</option>
+            <option value="rejected">已驳回</option>
+          </select>
+        </label>
+        <label>
+          标签
+          <input
+            value={tag}
+            onChange={(event) => setTag(event.target.value)}
+            placeholder="CRAC / 重庆市 / 换发证通知"
+          />
+        </label>
+      </section>
+
+      {message ? <div className="notice">{message}</div> : null}
+      {error ? <div className="error">{error}</div> : null}
+
+      <section className="summary">
+        <strong>{total}</strong>
+        <span>{status === "pending" ? "条待审核资讯" : "条资讯"}</span>
+      </section>
+
+      <div className="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>标题</th>
+              <th>类型</th>
+              <th>标签</th>
+              <th>地区</th>
+              <th>来源</th>
+              <th>置信度</th>
+              <th>状态</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            {loading ? (
+              <tr>
+                <td colSpan={8}>加载中...</td>
+              </tr>
+            ) : events.length === 0 ? (
+              <tr>
+                <td colSpan={8}>暂无数据</td>
+              </tr>
+            ) : (
+              events.map((event) => (
+                <tr key={event.id}>
+                  <td>
+                    <a href={event.source_url} target="_blank" rel="noreferrer">
+                      {event.title}
+                    </a>
+                    {event.summary ? <small>{event.summary}</small> : null}
+                  </td>
+                  <td>
+                    {contentTypes.find((item) => item.value === event.content_type)?.label ??
+                      event.content_type}
+                  </td>
+                  <td>
+                    <TagList tags={event.tags} />
+                  </td>
+                  <td>{[event.province, event.city].filter(Boolean).join(" / ") || "全国"}</td>
+                  <td>{event.source_name}</td>
+                  <td>{Math.round(event.confidence * 100)}%</td>
+                  <td>
+                    <span className={event.review_status === "approved" ? "badge" : "badge muted"}>
+                      {event.review_status}
+                    </span>
+                  </td>
+                  <td>
+                    <div className="actions">
+                      {event.review_status === "pending" ? (
+                        <>
+                        <button
+                          className="textButton"
+                          onClick={() => reviewEvent(event.id, "approved")}
+                          disabled={reviewingId === event.id || deletingId === event.id}
+                          type="button"
+                        >
+                          通过
+                        </button>
+                        <button
+                          className="textButton danger"
+                          onClick={() => reviewEvent(event.id, "rejected")}
+                          disabled={reviewingId === event.id || deletingId === event.id}
+                          type="button"
+                        >
+                          驳回
+                        </button>
+                        </>
+                      ) : null}
+                      <button
+                        className="iconButton danger"
+                        onClick={() => deleteEvent(event)}
+                        disabled={deletingId === event.id || reviewingId === event.id}
+                        title="删除"
+                        type="button"
+                      >
+                        <Trash2 size={16} />
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              ))
+            )}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
+function AuditView() {
+  return (
+    <PlaceholderView
+      title="审计日志"
+      description="数据库已有 audit_logs 表，后续接入管理员写操作后在这里展示。"
+      rows={["来源同步", "审核发布", "管理员操作"]}
+    />
+  );
+}
+
+function LlmSettingsView() {
+  const [apiBaseUrl, setApiBaseUrl] = useState("https://api.openai.com/v1");
+  const [model, setModel] = useState("gpt-4.1-mini");
+  const [apiKey, setApiKey] = useState("");
+  const [apiKeyConfigured, setApiKeyConfigured] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [testing, setTesting] = useState(false);
+  const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [testResult, setTestResult] = useState<TestLlmResult | null>(null);
+
+  async function loadSettings() {
+    setLoading(true);
+    setError(null);
+    try {
+      const response = await fetch("/api/v1/admin/discovery/settings/llm", {
+        headers: { Authorization: `Bearer ${adminToken}` }
+      });
+      const payload = (await response.json()) as ApiResponse<LlmSettings>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "LLM 配置加载失败");
+      }
+      setApiBaseUrl(payload.data.api_base_url);
+      setModel(payload.data.model);
+      setApiKeyConfigured(payload.data.api_key_configured);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "LLM 配置加载失败");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function saveSettings() {
+    setLoading(true);
+    setError(null);
+    setMessage(null);
+    try {
+      const response = await fetch("/api/v1/admin/discovery/settings/llm", {
+        method: "PUT",
+        headers: {
+          Authorization: `Bearer ${adminToken}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          api_base_url: apiBaseUrl,
+          model,
+          api_key: apiKey.trim() || null
+        })
+      });
+      const payload = (await response.json()) as ApiResponse<LlmSettings>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "保存失败");
+      }
+      setApiKey("");
+      setApiKeyConfigured(payload.data.api_key_configured);
+      setMessage("LLM 配置已保存");
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "保存失败");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function testSettings() {
+    setTesting(true);
+    setError(null);
+    setMessage(null);
+    setTestResult(null);
+    try {
+      const response = await fetch("/api/v1/admin/discovery/settings/llm/test", {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${adminToken}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          api_base_url: apiBaseUrl,
+          model,
+          api_key: apiKey.trim() || null
+        })
+      });
+      const payload = (await response.json()) as ApiResponse<TestLlmResult>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "测试失败");
+      }
+      setTestResult(payload.data);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "测试失败");
+    } finally {
+      setTesting(false);
+    }
+  }
+
+  useEffect(() => {
+    loadSettings();
+  }, []);
+
+  return (
+    <section className="workspace">
+      <header className="topbar">
+        <div>
+          <h1>LLM 配置</h1>
+          <p>配置资讯清洗使用的 OpenAI-compatible 接口，并测试连通性。</p>
+        </div>
+        <button className="iconButton" onClick={loadSettings} disabled={loading} title="刷新">
+          <RefreshCw size={18} />
+        </button>
+      </header>
+
+      {message ? <div className="notice">{message}</div> : null}
+      {error ? <div className="error">{error}</div> : null}
+
+      <section className="formPanel">
+        <label>
+          API Base URL
+          <input value={apiBaseUrl} onChange={(event) => setApiBaseUrl(event.target.value)} />
+        </label>
+        <label>
+          模型
+          <input value={model} onChange={(event) => setModel(event.target.value)} />
+        </label>
+        <label>
+          API Key
+          <input
+            value={apiKey}
+            onChange={(event) => setApiKey(event.target.value)}
+            placeholder={apiKeyConfigured ? "已配置，留空则保留原值" : "未配置"}
+            type="password"
+          />
+        </label>
+        <div className="actions">
+          <button className="textButton" onClick={saveSettings} disabled={loading} type="button">
+            保存
+          </button>
+          <button className="textButton" onClick={testSettings} disabled={testing} type="button">
+            {testing ? "测试中..." : "测试接口"}
+          </button>
+        </div>
+      </section>
+
+      {testResult ? (
+        <section className={testResult.success ? "notice" : "error"}>
+          <strong>{testResult.message}</strong>
+          {testResult.content_type ? <span> 类型：{testResult.content_type}</span> : null}
+          {testResult.summary ? <small>{testResult.summary}</small> : null}
+        </section>
+      ) : null}
+    </section>
+  );
+}
+
+function Metric({ icon, label, value }: { icon: React.ReactNode; label: string; value: string }) {
+  return (
+    <div className="metric">
+      <span>{icon}</span>
+      <div>
+        <small>{label}</small>
+        <strong>{value}</strong>
+      </div>
+    </div>
+  );
+}
+
+function PlaceholderView({
+  title,
+  description,
+  rows
+}: {
+  title: string;
+  description: string;
+  rows: string[];
+}) {
+  return (
+    <section className="workspace">
+      <header className="topbar">
+        <div>
+          <h1>{title}</h1>
+          <p>{description}</p>
+        </div>
+      </header>
+      <div className="emptyState">
+        {rows.map((row) => (
+          <div key={row}>
+            <strong>{row}</strong>
+            <span>接口待接入</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);

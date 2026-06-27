@@ -1,0 +1,5665 @@
+[
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 0.0083,
+    "unit": "kHz",
+    "services": [
+      "（待规划） （未"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 0
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0083,
+    "upper_mhz": 0.009,
+    "unit": "kHz",
+    "services": [
+      "气象辅助 气象"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 1
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.009,
+    "upper_mhz": 0.0113,
+    "unit": "kHz",
+    "services": [
+      "气象辅助 气象",
+      "无线电导航 无线"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 2
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0113,
+    "upper_mhz": 0.014,
+    "unit": "kHz",
+    "services": [
+      "无线电导航 无线"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 3
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.014,
+    "upper_mhz": 0.01995,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "水上移动 水上"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 4
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.01995,
+    "upper_mhz": 0.02005,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号（20kHz） 标准"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 5
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.02005,
+    "upper_mhz": 0.07,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "水上移动 水上"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 6
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.07,
+    "upper_mhz": 0.072,
+    "unit": "kHz",
+    "services": [
+      "无线电导航 无线",
+      "[固定] [固",
+      "[水上移动] [水"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 7
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.072,
+    "upper_mhz": 0.084,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "水上移动 水上",
+      "无线电导航 无线"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 8
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.004,
+    "upper_mhz": 0.086,
+    "unit": "kHz",
+    "services": [
+      "无线电导航 无线电",
+      "[固定] [固定",
+      "[水上移动] [水上"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 9
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.006,
+    "upper_mhz": 0.09,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "水上移动 水上移",
+      "无线电导航 无线电"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 10
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 0.11,
+    "unit": "kHz",
+    "services": [
+      "无线电导航 无线电",
+      "[固定] [固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 11
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.01,
+    "upper_mhz": 0.112,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "水上移动 水上移",
+      "无线电导航 无线电"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 12
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.012,
+    "upper_mhz": 0.1176,
+    "unit": "kHz",
+    "services": [
+      "无线电导航 无线电",
+      "[固定] [固定",
+      "[水上移动] [水上"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 13
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.1176,
+    "upper_mhz": 126.117,
+    "unit": "kHz",
+    "services": [
+      "固定 固",
+      "水上移动 水",
+      "无线电导航 无"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 14
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.126,
+    "upper_mhz": 129.126,
+    "unit": "kHz",
+    "services": [
+      "无线电导航 无",
+      "[固定] [",
+      "[水上移动] ["
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 15
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.129,
+    "upper_mhz": 160.129,
+    "unit": "kHz",
+    "services": [
+      "固定 固",
+      "水上移动 水",
+      "无线电导航 无"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 16
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.19,
+    "upper_mhz": 0.2,
+    "unit": "kHz",
+    "services": [
+      "空无线电导航 航空无线电导"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 17
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.315,
+    "upper_mhz": 0.325,
+    "unit": "kHz",
+    "services": [
+      "航空无线电导",
+      "水上无线电导"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 18
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.415,
+    "upper_mhz": 0.495,
+    "unit": "kHz",
+    "services": [
+      "水上移动",
+      "[航空无线电导航]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 19
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.495,
+    "upper_mhz": 0.505,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 20
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.505,
+    "upper_mhz": 0.5265,
+    "unit": "kHz",
+    "services": [
+      "水上移动",
+      "航空无线电导航",
+      "[航空移动]",
+      "[陆地移动]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 21
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.5265,
+    "upper_mhz": 0.535,
+    "unit": "kHz",
+    "services": [
+      "广播",
+      "[移动]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 22
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.535,
+    "upper_mhz": 1.6065,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 23
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1.6065,
+    "upper_mhz": 1.8,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动",
+      "无线电定位",
+      "无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 24
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1.8,
+    "upper_mhz": 2.0,
+    "unit": "kHz",
+    "services": [
+      "业余",
+      "固定",
+      "移动（航空移动除外）",
+      "无线电导航",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 25
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.0,
+    "upper_mhz": 2.065,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 26
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.065,
+    "upper_mhz": 2.107,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 27
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.107,
+    "upper_mhz": 2.17,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 28
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.17,
+    "upper_mhz": 2.1735,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 29
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.1735,
+    "upper_mhz": 2.1905,
+    "unit": "kHz",
+    "services": [
+      "移动（遇险和呼叫）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 30
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.1905,
+    "upper_mhz": 2.194,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 31
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.194,
+    "upper_mhz": 2.3,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 32
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.3,
+    "upper_mhz": 2.495,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动",
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 33
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.495,
+    "upper_mhz": 2.501,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号（2500kHz）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 34
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.501,
+    "upper_mhz": 2.502,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号",
+      "[空间研究]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 35
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.502,
+    "upper_mhz": 2.505,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 36
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.505,
+    "upper_mhz": 2.85,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 37
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2.85,
+    "upper_mhz": 3.025,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 38
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.025,
+    "upper_mhz": 3155.302,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR） 航空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 39
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.155,
+    "upper_mhz": 3200.315,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "移动（航空移动（R）除外） 移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 40
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.2,
+    "upper_mhz": 3230.32,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "移动（航空移动（R）除外） 移动",
+      "广播 广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 41
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.23,
+    "upper_mhz": 3400.323,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "移动（航空移动除外） 移动",
+      "广播 广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 42
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.4,
+    "upper_mhz": 3500.34,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R） 航空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 43
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.5,
+    "upper_mhz": 3900.35,
+    "unit": "kHz",
+    "services": [
+      "业余 业余",
+      "固定 固定",
+      "移动 移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 44
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.9,
+    "upper_mhz": 3.95,
+    "unit": "kHz",
+    "services": [
+      "航空移动",
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 45
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.95,
+    "upper_mhz": 4.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 46
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.0,
+    "upper_mhz": 4.063,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 47
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.063,
+    "upper_mhz": 4.438,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 48
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.438,
+    "upper_mhz": 4.488,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 49
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.488,
+    "upper_mhz": 4.65,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 50
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.65,
+    "upper_mhz": 4.7,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R） 航空移"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 51
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.7,
+    "upper_mhz": 4.75,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR） 航空移"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 52
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.75,
+    "upper_mhz": 4.85,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "广播 广播",
+      "[陆地移动] [陆地"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 53
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.85,
+    "upper_mhz": 4.995,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "陆地移动 陆地移",
+      "广播 广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 54
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4.995,
+    "upper_mhz": 5.003,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号（5000kHz） 标准频"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 55
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.003,
+    "upper_mhz": 5.005,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号 标准频",
+      "[空间研究] [空间"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 56
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.005,
+    "upper_mhz": 5.06,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "广播 广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 57
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.06,
+    "upper_mhz": 5.25,
+    "unit": "kHz",
+    "services": [
+      "固定 固定",
+      "[移动（航空移动除外）] [移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 58
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.25,
+    "upper_mhz": 5.275,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 59
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.275,
+    "upper_mhz": 5.3515,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 60
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.3515,
+    "upper_mhz": 5.3665,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 61
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.3665,
+    "upper_mhz": 5.45,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 62
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.45,
+    "upper_mhz": 5.48,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "航空移动（OR）",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 63
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.48,
+    "upper_mhz": 5.68,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 64
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.68,
+    "upper_mhz": 5.73,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 65
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.73,
+    "upper_mhz": 5.9,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 66
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.9,
+    "upper_mhz": 6.2,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 67
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 6.2,
+    "upper_mhz": 6.525,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 68
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 6.525,
+    "upper_mhz": 6.685,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 69
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 6.685,
+    "upper_mhz": 6.765,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 70
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 6.765,
+    "upper_mhz": 6.795,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动（R）除外）",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 71
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 6.795,
+    "upper_mhz": 7.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动（R）除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 72
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7.0,
+    "upper_mhz": 7.1,
+    "unit": "kHz",
+    "services": [
+      "业余",
+      "卫星业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 73
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7.1,
+    "upper_mhz": 7.2,
+    "unit": "kHz",
+    "services": [
+      "业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 74
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7.2,
+    "upper_mhz": 7.45,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 75
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7.45,
+    "upper_mhz": 8.1,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动（R）除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 76
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8.1,
+    "upper_mhz": 8.195,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 77
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8.195,
+    "upper_mhz": 8.815,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 78
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8.815,
+    "upper_mhz": 8.965,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 79
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8.965,
+    "upper_mhz": 9.04,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 80
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.04,
+    "upper_mhz": 9.305,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 81
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.305,
+    "upper_mhz": 9.355,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 82
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.355,
+    "upper_mhz": 9.4,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 83
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.4,
+    "upper_mhz": 9.9,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 84
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.9,
+    "upper_mhz": 9.995,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 85
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.995,
+    "upper_mhz": 10.003,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号（10000kHz）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 86
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 10.003,
+    "upper_mhz": 10.005,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号",
+      "[空间研究]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 87
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 10.005,
+    "upper_mhz": 10.1,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 88
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 10.1,
+    "upper_mhz": 10.15,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 89
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 10.15,
+    "upper_mhz": 11.175,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 90
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 11.175,
+    "upper_mhz": 11.275,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 91
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 11.275,
+    "upper_mhz": 11.4,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 92
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 11.4,
+    "upper_mhz": 11.6,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 93
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 11.6,
+    "upper_mhz": 12.1,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 94
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 12.1,
+    "upper_mhz": 12.23,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 95
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 12.23,
+    "upper_mhz": 13.2,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 96
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.2,
+    "upper_mhz": 13.26,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 97
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.26,
+    "upper_mhz": 13.36,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 98
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.36,
+    "upper_mhz": 13.41,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 99
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.41,
+    "upper_mhz": 13.45,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 100
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.45,
+    "upper_mhz": 13.55,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动(航空移动(R)除外)]",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 101
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.55,
+    "upper_mhz": 13.553,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 102
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.553,
+    "upper_mhz": 13.567,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 103
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.567,
+    "upper_mhz": 13.57,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 104
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.57,
+    "upper_mhz": 13.87,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 105
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13.87,
+    "upper_mhz": 14.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 106
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 14.0,
+    "upper_mhz": 14.25,
+    "unit": "kHz",
+    "services": [
+      "业余",
+      "卫星业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 107
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 14.25,
+    "upper_mhz": 14.35,
+    "unit": "kHz",
+    "services": [
+      "业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 108
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 14.35,
+    "upper_mhz": 14.99,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 109
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 14.99,
+    "upper_mhz": 15.005,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号（15000kHz）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 110
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 15.005,
+    "upper_mhz": 15.01,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号",
+      "[空间研究]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 111
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 15.01,
+    "upper_mhz": 15.1,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 112
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 15.1,
+    "upper_mhz": 15.8,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 113
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 15.8,
+    "upper_mhz": 16.1,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 114
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 16.1,
+    "upper_mhz": 16.2,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 115
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 16.2,
+    "upper_mhz": 16.36,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 116
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 16.36,
+    "upper_mhz": 17.41,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 117
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 17.41,
+    "upper_mhz": 17.48,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 118
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 17.48,
+    "upper_mhz": 17.9,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 119
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 17.9,
+    "upper_mhz": 17.97,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 120
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 17.97,
+    "upper_mhz": 18.03,
+    "unit": "kHz",
+    "services": [
+      "航空移动（OR）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 121
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18.03,
+    "upper_mhz": 18.052,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 122
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18.052,
+    "upper_mhz": 18.068,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[空间研究]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 123
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18.068,
+    "upper_mhz": 18.168,
+    "unit": "kHz",
+    "services": [
+      "业余",
+      "卫星业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 124
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18.168,
+    "upper_mhz": 18.78,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 125
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18.78,
+    "upper_mhz": 18.9,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 126
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18.9,
+    "upper_mhz": 19.02,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 127
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 19.02,
+    "upper_mhz": 19.68,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 128
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 19.68,
+    "upper_mhz": 19.8,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 129
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 19.8,
+    "upper_mhz": 19.99,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 130
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 19.99,
+    "upper_mhz": 19.995,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号",
+      "[空间研究]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 131
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 19.995,
+    "upper_mhz": 20.01,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号（20000kHz）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 132
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 20.01,
+    "upper_mhz": 21.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 133
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 21.0,
+    "upper_mhz": 21.45,
+    "unit": "kHz",
+    "services": [
+      "业余",
+      "卫星业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 134
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 21.45,
+    "upper_mhz": 21.85,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 135
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 21.85,
+    "upper_mhz": 21.924,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 136
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 21.924,
+    "upper_mhz": 22.0,
+    "unit": "kHz",
+    "services": [
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 137
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 22.0,
+    "upper_mhz": 22.855,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 138
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 22.855,
+    "upper_mhz": 23.0,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 139
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 23.0,
+    "upper_mhz": 23.2,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "[移动（航空移动（R）除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 140
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 23.2,
+    "upper_mhz": 23.35,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "航空移动（OR）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 141
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 23.35,
+    "upper_mhz": 24.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 142
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24.0,
+    "upper_mhz": 24.45,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 143
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24.45,
+    "upper_mhz": 24.6,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "陆地移动",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 144
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24.6,
+    "upper_mhz": 24.89,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 145
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24.89,
+    "upper_mhz": 24.99,
+    "unit": "kHz",
+    "services": [
+      "业余",
+      "卫星业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 146
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24.99,
+    "upper_mhz": 25.005,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号（25000kHz）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 147
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 25.005,
+    "upper_mhz": 25.01,
+    "unit": "kHz",
+    "services": [
+      "标准频率和时间信号",
+      "[空间研究]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 148
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 25.01,
+    "upper_mhz": 25.07,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 149
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 25.07,
+    "upper_mhz": 25.21,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 150
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 25.21,
+    "upper_mhz": 25.55,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 151
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 25.55,
+    "upper_mhz": 25.67,
+    "unit": "kHz",
+    "services": [
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 152
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 25.67,
+    "upper_mhz": 26.1,
+    "unit": "kHz",
+    "services": [
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 153
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 26.1,
+    "upper_mhz": 26.175,
+    "unit": "kHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 154
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 26.175,
+    "upper_mhz": 26.2,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 155
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 26.2,
+    "upper_mhz": 26.35,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 156
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 26.35,
+    "upper_mhz": 26.957,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 157
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 26.957,
+    "upper_mhz": 27.283,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 158
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 27.283,
+    "upper_mhz": 27.5,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 159
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 27.5,
+    "upper_mhz": 28.0,
+    "unit": "MHz",
+    "services": [
+      "气象辅助",
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 160
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 28.0,
+    "upper_mhz": 29.7,
+    "unit": "MHz",
+    "services": [
+      "业余",
+      "卫星业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 161
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 29.7,
+    "upper_mhz": 30.005,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 162
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 30.005,
+    "upper_mhz": 30.01,
+    "unit": "MHz",
+    "services": [
+      "空间操作（卫星识别）",
+      "固定",
+      "移动",
+      "空间研究"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 163
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 30.01,
+    "upper_mhz": 37.5,
+    "unit": "MHz",
+    "services": [
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 164
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 37.5,
+    "upper_mhz": 38.25,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "陆地移动",
+      "[射电天文]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 165
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 38.25,
+    "upper_mhz": 39.5,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 166
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 39.5,
+    "upper_mhz": 40.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "陆地移动",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 167
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 40.0,
+    "upper_mhz": 40.66,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 168
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 40.66,
+    "upper_mhz": 40.7,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 169
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 40.7,
+    "upper_mhz": 50.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "陆地移动",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 170
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 44.0,
+    "upper_mhz": 47.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 171
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 47.0,
+    "upper_mhz": 50.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 172
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 50.0,
+    "upper_mhz": 54.0,
+    "unit": "MHz",
+    "services": [
+      "业余 业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 173
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 54.0,
+    "upper_mhz": 74.8,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 174
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 74.8,
+    "upper_mhz": 75.2,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 175
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 75.2,
+    "upper_mhz": 87.0,
+    "unit": "MHz",
+    "services": [
+      "固定 固定",
+      "陆地移动 移动",
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 176
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 87.0,
+    "upper_mhz": 108.0,
+    "unit": "MHz",
+    "services": [
+      "广播 固定",
+      "移动",
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 177
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 144.0,
+    "upper_mhz": 146.0,
+    "unit": "MHz",
+    "services": [
+      "业余",
+      "卫星业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 178
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 146.0,
+    "upper_mhz": 149.9,
+    "unit": "MHz",
+    "services": [
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 179
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 149.9,
+    "upper_mhz": 150.05,
+    "unit": "MHz",
+    "services": [
+      "卫星移动（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 180
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 150.05,
+    "upper_mhz": 156.025,
+    "unit": "MHz",
+    "services": [
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 181
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 156.025,
+    "upper_mhz": 156.762,
+    "unit": "MHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 182
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 156.7625,
+    "upper_mhz": 156.78,
+    "unit": "MHz",
+    "services": [
+      "水上移动",
+      "[卫星移动（地对空）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 183
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 156.7875,
+    "upper_mhz": 156.81,
+    "unit": "MHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 184
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 156.8125,
+    "upper_mhz": 156.83,
+    "unit": "MHz",
+    "services": [
+      "水上移动",
+      "[卫星移动（地对空）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 185
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 156.8375,
+    "upper_mhz": 157.18,
+    "unit": "MHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 186
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 162.0125,
+    "upper_mhz": 162.03,
+    "unit": "MHz",
+    "services": [
+      "水上移动",
+      "[航空移动（OR）]",
+      "[卫星移动（地对空）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 187
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 162.0375,
+    "upper_mhz": 162.05,
+    "unit": "MHz",
+    "services": [
+      "水上移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 188
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 162.05,
+    "upper_mhz": 216.0,
+    "unit": "MHz",
+    "services": [
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 189
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 174.0,
+    "upper_mhz": 223.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 190
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 6.0,
+    "upper_mhz": 223.0,
+    "unit": "MHz",
+    "services": [
+      "地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 191
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.0,
+    "upper_mhz": 233.0,
+    "unit": "MHz",
+    "services": [
+      "定 固定",
+      "动 移动",
+      "广播",
+      "航空无线电导航",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 192
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 233.0,
+    "upper_mhz": 235.0,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 193
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 235.0,
+    "upper_mhz": 237.0,
+    "unit": "MHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 194
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 237.0,
+    "upper_mhz": 278.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 195
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 278.0,
+    "upper_mhz": 282.0,
+    "unit": "MHz",
+    "services": [
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 196
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 282.0,
+    "upper_mhz": 328.6,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "卫星标",
+      "气象辅"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 197
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 404.0,
+    "upper_mhz": 405.0,
+    "unit": "MHz",
+    "services": [
+      "气象辅助",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 198
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 405.0,
+    "upper_mhz": 406.0,
+    "unit": "MHz",
+    "services": [
+      "气象辅助"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 199
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 406.0,
+    "upper_mhz": 406.1,
+    "unit": "MHz",
+    "services": [
+      "卫星移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 200
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 406.1,
+    "upper_mhz": 430.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 201
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 420.0,
+    "upper_mhz": 430.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 202
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 430.0,
+    "upper_mhz": 432.0,
+    "unit": "MHz",
+    "services": [
+      "位 无线电定位",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 203
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 432.0,
+    "upper_mhz": 438.0,
+    "unit": "MHz",
+    "services": [
+      "位 无线电定位",
+      "[业余]",
+      "球探测]（有源） [卫星地球探测（有源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 204
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 438.0,
+    "upper_mhz": 440.0,
+    "unit": "MHz",
+    "services": [
+      "位 无线电定位",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 205
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 441.0,
+    "unit": "MHz",
+    "services": [
+      "固定 固定",
+      "移动（航空移"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 206
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1.0,
+    "upper_mhz": 449.0,
+    "unit": "MHz",
+    "services": [
+      "[无线电定位",
+      "陆地移动"
+    ],
+    "footnotes": [
+      "5.269"
+    ],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 207
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.0,
+    "upper_mhz": 451.0,
+    "unit": "MHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 208
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 450.0,
+    "upper_mhz": 455.0,
+    "unit": "MHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 209
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1.0,
+    "upper_mhz": 458.0,
+    "unit": "MHz",
+    "services": [
+      "移动",
+      "陆地移动"
+    ],
+    "footnotes": [
+      "5.2"
+    ],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 210
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 455.0,
+    "upper_mhz": 456.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [
+      "5.2"
+    ],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 211
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8.0,
+    "upper_mhz": 459.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "固定 移动"
+    ],
+    "footnotes": [
+      "5.2"
+    ],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 212
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.0,
+    "upper_mhz": 470.0,
+    "unit": "MHz",
+    "services": [
+      "固定 固定",
+      "陆地移动 移动"
+    ],
+    "footnotes": [
+      "5.2"
+    ],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 213
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 470.0,
+    "upper_mhz": 798.0,
+    "unit": "MHz",
+    "services": [
+      "广播",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 214
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 798.0,
+    "upper_mhz": 890.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 215
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 890.0,
+    "upper_mhz": 960.0,
+    "unit": "MHz",
+    "services": [
+      "陆地移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 216
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 960.0,
+    "upper_mhz": 1087.7,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航",
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 217
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1087.7,
+    "upper_mhz": 1092.3,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航",
+      "航空移动（R）",
+      "卫星航空移动（R）（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 218
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1092.3,
+    "upper_mhz": 1164.0,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航",
+      "航空移动（R）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 219
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1164.0,
+    "upper_mhz": 1215.0,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航",
+      "卫星无线电导航（空对地）（空对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 220
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1215.0,
+    "upper_mhz": 1240.0,
+    "unit": "MHz",
+    "services": [
+      "无线电定位",
+      "卫星无线电导航（空对地）（空对空）",
+      "卫星地球探测（有源）",
+      "空间研究（有源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 221
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1240.0,
+    "upper_mhz": 1260.0,
+    "unit": "MHz",
+    "services": [
+      "无线电定位",
+      "卫星无线电导航（空对地） （空对空）",
+      "卫星地球探测（有源）",
+      "空间研究（有源）",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 222
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1260.0,
+    "upper_mhz": 1300.0,
+    "unit": "MHz",
+    "services": [
+      "无线电定位",
+      "卫星地球探测（有源）",
+      "空间研究（有源）",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 223
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1300.0,
+    "upper_mhz": 1350.0,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航",
+      "卫星无线电导航（地对空）",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 224
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1350.0,
+    "upper_mhz": 1400.0,
+    "unit": "MHz",
+    "services": [
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 225
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1400.0,
+    "upper_mhz": 1427.0,
+    "unit": "MHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 226
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1427.0,
+    "upper_mhz": 1452142.0,
+    "unit": "MHz",
+    "services": [
+      "固定 空间",
+      "移动（航空移动除外） 固定",
+      "移动",
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 227
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1452.0,
+    "upper_mhz": 1492145.0,
+    "unit": "MHz",
+    "services": [
+      "固定 固定",
+      "移动 移动",
+      "广播 广播",
+      "卫星广播 卫星"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 228
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8.0,
+    "upper_mhz": 1525.0,
+    "unit": "MHz",
+    "services": [
+      "移动（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 229
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5.0,
+    "upper_mhz": 1530.0,
+    "unit": "MHz",
+    "services": [
+      "移动（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 230
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 1535.0,
+    "unit": "MHz",
+    "services": [
+      "移动（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 231
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1535.0,
+    "upper_mhz": 1559.0,
+    "unit": "MHz",
+    "services": [
+      "卫星移动（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 232
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1559.0,
+    "upper_mhz": 1610.0,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航",
+      "卫星无线电导航（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 233
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 1613.8,
+    "unit": "MHz",
+    "services": [
+      "星移动（地对空） 卫"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 234
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3.8,
+    "upper_mhz": 1626.5,
+    "unit": "MHz",
+    "services": [
+      "星移动（地对空） 卫",
+      "卫星移动（空对地）] ["
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 235
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 6.5,
+    "upper_mhz": 1660.5,
+    "unit": "MHz",
+    "services": [
+      "星移动（地对空） 卫"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 236
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1660.5,
+    "upper_mhz": 1668.0,
+    "unit": "MHz",
+    "services": [
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 237
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1668.0,
+    "upper_mhz": 1668.4,
+    "unit": "MHz",
+    "services": [
+      "射电天文",
+      "卫星移动（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 238
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1668.4,
+    "upper_mhz": 1670.0,
+    "unit": "MHz",
+    "services": [
+      "卫星移动（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 239
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 1980.0,
+    "upper_mhz": 2010.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "卫星移动（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 240
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2010.0,
+    "upper_mhz": 2025.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 241
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2025.0,
+    "upper_mhz": 2110.0,
+    "unit": "MHz",
+    "services": [
+      "空间操作（地对空）（空对空）",
+      "卫星地球探测（地对空）（空对",
+      "固定",
+      "移动",
+      "空间研究（地对空）（空对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 242
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2110.0,
+    "upper_mhz": 2170.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 243
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2170.0,
+    "upper_mhz": 2200.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "卫星移动（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 244
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2200.0,
+    "upper_mhz": 2290.0,
+    "unit": "MHz",
+    "services": [
+      "空间操作（空对地）（空",
+      "卫星地球探测（空对地）",
+      "固定",
+      "移动",
+      "空间研究（空对地）（空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 245
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2290.0,
+    "upper_mhz": 2300.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）",
+      "空间研究（深空）（空对"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 246
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 300.0,
+    "upper_mhz": 2308230.0,
+    "unit": "MHz",
+    "services": [
+      "固定 固定",
+      "移动 移动",
+      "无线电定位 无线",
+      "[业余] [业"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 247
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 308.0,
+    "upper_mhz": 2387.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 248
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 387.0,
+    "upper_mhz": 2400.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "无线电定位",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 249
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 400.0,
+    "upper_mhz": 2450.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "无线电定位",
+      "工业、科学和医疗（ISM）",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 250
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 450.0,
+    "upper_mhz": 2483.5,
+    "unit": "MHz",
+    "services": [
+      "固定 固定",
+      "移动 移动",
+      "无线电定位 无线",
+      "工业、科学和医疗（ISM）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 251
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 2900.0,
+    "upper_mhz": 3100.0,
+    "unit": "MHz",
+    "services": [
+      "无线电导航",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 252
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3100.0,
+    "upper_mhz": 3300.0,
+    "unit": "MHz",
+    "services": [
+      "无线电定位",
+      "[卫星地球探测（有源）]",
+      "[空间研究（有源）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 253
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3300.0,
+    "upper_mhz": 3400.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "无线电定位",
+      "[业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 254
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3400.0,
+    "upper_mhz": 3500.0,
+    "unit": "MHz",
+    "services": [
+      "移动（航空移动除外）",
+      "固定",
+      "卫星固定（空对地）",
+      "[业余]",
+      "[航空移动]",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 255
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3500.0,
+    "upper_mhz": 3700.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动（航空移动除外）",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 256
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 3700.0,
+    "upper_mhz": 4200.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 257
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4200.0,
+    "upper_mhz": 4400.0,
+    "unit": "MHz",
+    "services": [
+      "航空移动（R）",
+      "航空无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 258
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4400.0,
+    "upper_mhz": 4500.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 259
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4500.0,
+    "upper_mhz": 4800.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 260
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4800.0,
+    "upper_mhz": 4990.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "[射电天文]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 261
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4990.0,
+    "upper_mhz": 5000.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动（航空移动除外）",
+      "射电天文",
+      "[空间研究（无源）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 262
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5000.0,
+    "upper_mhz": 5010.0,
+    "unit": "MHz",
+    "services": [
+      "卫星航空移动（R）",
+      "航空无线电导航",
+      "卫星无线电导航（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 263
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5010.0,
+    "upper_mhz": 5030.0,
+    "unit": "MHz",
+    "services": [
+      "卫星航空移动（R）",
+      "航空无线电导航",
+      "卫星无线电导航（空对地）（空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 264
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5030.0,
+    "upper_mhz": 5091.0,
+    "unit": "MHz",
+    "services": [
+      "航空移动（R）",
+      "卫星航空移动（R）",
+      "航空无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 265
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5091.0,
+    "upper_mhz": 5150.0,
+    "unit": "MHz",
+    "services": [
+      "卫星固定（地对空）",
+      "航空移动",
+      "卫星航空移动（R）",
+      "航空无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 266
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5470.0,
+    "upper_mhz": 5570.0,
+    "unit": "MHz",
+    "services": [
+      "水上无线电导航",
+      "移动（航空移动除外）",
+      "卫星地球探测（有源）",
+      "空间研究（有源）",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 267
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5570.0,
+    "upper_mhz": 5650.0,
+    "unit": "MHz",
+    "services": [
+      "水上无线电导航",
+      "移动（航空移动除外）",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 268
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5650.0,
+    "upper_mhz": 5725.0,
+    "unit": "MHz",
+    "services": [
+      "无线电定位",
+      "移动（航空移动除外）",
+      "[业余]",
+      "[空间研究（深空）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 269
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5725.0,
+    "upper_mhz": 5830.0,
+    "unit": "MHz",
+    "services": [
+      "无线电定位",
+      "[业余]",
+      "[工业、科学和医疗（ISM）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 270
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5830.0,
+    "upper_mhz": 5850.0,
+    "unit": "MHz",
+    "services": [
+      "无线电定位",
+      "[业余]",
+      "[卫星业余] （空对地）",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 271
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5850.0,
+    "upper_mhz": 5875.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空）",
+      "移动",
+      "[无线电定位]",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 272
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5875.0,
+    "upper_mhz": 5925.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空）",
+      "移动",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 273
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5925.0,
+    "upper_mhz": 6700.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "卫星固定（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 274
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 6700.0,
+    "upper_mhz": 7075.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空）（空对地）",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 275
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7075.0,
+    "upper_mhz": 7145.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 276
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7145.0,
+    "upper_mhz": 7190.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "移动",
+      "空间研究（深空）（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 277
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7190.0,
+    "upper_mhz": 7235.0,
+    "unit": "MHz",
+    "services": [
+      "卫星地球探测（地对空）",
+      "固定",
+      "移动",
+      "空间研究（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 278
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7235.0,
+    "upper_mhz": 7250.0,
+    "unit": "MHz",
+    "services": [
+      "卫星地球探测（地对空）",
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 279
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7250.0,
+    "upper_mhz": 7300.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 280
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7300.0,
+    "upper_mhz": 7375.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 281
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8025.0,
+    "upper_mhz": 8175.0,
+    "unit": "MHz",
+    "services": [
+      "卫星地球探测（空对地） 卫星地",
+      "固定 固定",
+      "卫星固定（地对空） 卫星固",
+      "移动 移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 282
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8175.0,
+    "upper_mhz": 8215.0,
+    "unit": "MHz",
+    "services": [
+      "卫星地球探测（空对地） 卫星地",
+      "固定 固定",
+      "卫星固定（地对空） 卫星固",
+      "卫星气象（地对空） 卫星气",
+      "移动 移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 283
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8215.0,
+    "upper_mhz": 8286.0,
+    "unit": "MHz",
+    "services": [
+      "卫星地球探测（空对地） 卫星地",
+      "固定 固定",
+      "卫星固定（地对空） 卫星固",
+      "移动 移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 284
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8286.0,
+    "upper_mhz": 8363.0,
+    "unit": "MHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 285
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8363.0,
+    "upper_mhz": 8400.0,
+    "unit": "MHz",
+    "services": [
+      "卫星地球探测（空对地）",
+      "固定",
+      "卫星固定（地对空）",
+      "移动"
+    ],
+    "footnotes": [
+      "5.4"
+    ],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 286
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 8412.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "（航空移动除外） 移动（航空移",
+      "研究（空对地） 空间研究（空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 287
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 9.0,
+    "upper_mhz": 8500.0,
+    "unit": "MHz",
+    "services": [
+      "（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 288
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 8550.0,
+    "unit": "MHz",
+    "services": [
+      "电定位 无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 289
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 8650.0,
+    "unit": "MHz",
+    "services": [
+      "电定位 卫星地球探测",
+      "研究（有源） 无线电定位",
+      "地球探测（有源） 空间研究（有"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 290
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 8750.0,
+    "unit": "MHz",
+    "services": [
+      "电定位 无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 291
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 750.0,
+    "upper_mhz": 8850.0,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 292
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 850.0,
+    "upper_mhz": 9000.0,
+    "unit": "MHz",
+    "services": [
+      "水上无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 293
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 0.0,
+    "upper_mhz": 9200.0,
+    "unit": "MHz",
+    "services": [
+      "航空无线电导航",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 294
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 200.0,
+    "upper_mhz": 9300.0,
+    "unit": "MHz",
+    "services": [
+      "水上无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 295
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 300.0,
+    "upper_mhz": 9800.0,
+    "unit": "MHz",
+    "services": [
+      "无线电导航",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 296
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 10680.0,
+    "upper_mhz": 10700.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 297
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 10700.0,
+    "upper_mhz": 11700.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动（航空移动除外）",
+      "移动（航空移",
+      "广播",
+      "卫星广播",
+      "卫星固定（空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 298
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 12750.0,
+    "upper_mhz": 13000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地",
+      "移动",
+      "[空间研究（"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 299
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13400.0,
+    "upper_mhz": 13750.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 300
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 13750.0,
+    "upper_mhz": 14000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星固定（地对空）",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 301
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 14000.0,
+    "upper_mhz": 14400.0,
+    "unit": "GHz",
+    "services": [
+      "卫星固定（地对空）",
+      "[卫星移动（地对空）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 302
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4500.0,
+    "upper_mhz": 14800.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空）",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 303
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4800.0,
+    "upper_mhz": 15350.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 304
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5400.0,
+    "upper_mhz": 15700.0,
+    "unit": "GHz",
+    "services": [
+      "航空无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 305
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 15630.0,
+    "upper_mhz": 15700.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "航空无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 306
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 15700.0,
+    "upper_mhz": 16600.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 307
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 16600.0,
+    "upper_mhz": 17100.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "[空间研究（深空）（地对空）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 308
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 17100.0,
+    "upper_mhz": 17200.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 309
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 17200.0,
+    "upper_mhz": 17300.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（有源）",
+      "无线电定位",
+      "空间研究（有源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 310
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 17300.0,
+    "upper_mhz": 17700.0,
+    "unit": "GHz",
+    "services": [
+      "卫星固定（地对空）",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 311
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 17700.0,
+    "upper_mhz": 18400.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地） （地对空）",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 312
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18400.0,
+    "upper_mhz": 18600.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "卫星固定（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 313
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18600.0,
+    "upper_mhz": 18800.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动（航空移动除外）",
+      "卫星地球探测（无源）",
+      "[空间研究（无源）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 314
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 18800.0,
+    "upper_mhz": 19300.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "卫星固定（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 315
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 19300.0,
+    "upper_mhz": 19700.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 316
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 19700.0,
+    "upper_mhz": 21200.0,
+    "unit": "GHz",
+    "services": [
+      "卫星固定（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 317
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 21200.0,
+    "upper_mhz": 21400.0,
+    "unit": "GHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 318
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 21400.0,
+    "upper_mhz": 22000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星广播"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 319
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 22000.0,
+    "upper_mhz": 23600.0,
+    "unit": "GHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 320
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 23600.0,
+    "upper_mhz": 24000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 321
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24000.0,
+    "upper_mhz": 24050.0,
+    "unit": "GHz",
+    "services": [
+      "业余",
+      "卫星业余",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 322
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24050.0,
+    "upper_mhz": 24250.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "[业余]",
+      "[卫星地球探测（有源）]",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 323
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24250.0,
+    "upper_mhz": 24450.0,
+    "unit": "GHz",
+    "services": [
+      "无线电导航",
+      "固定",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 324
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24450.0,
+    "upper_mhz": 24650.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "移动",
+      "无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 325
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 24750.0,
+    "upper_mhz": 25000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 326
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 25500.0,
+    "upper_mhz": 27000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测",
+      "固定",
+      "卫星间",
+      "移动",
+      "空间研究（空",
+      "[卫星标准频"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 327
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 27000.0,
+    "upper_mhz": 27500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地",
+      "卫星间",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 328
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 31000.0,
+    "upper_mhz": 31300.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "[卫星标准频率和时间信号（空对地）",
+      "[空间研究]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 329
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 31300.0,
+    "upper_mhz": 31500.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 330
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 31500.0,
+    "upper_mhz": 31800.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）",
+      "[固定]",
+      "[移动（航空移动除外）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 331
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 31800.0,
+    "upper_mhz": 32000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "无线电导航",
+      "空间研究（深空）（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 332
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 32000.0,
+    "upper_mhz": 32300.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "无线电导航",
+      "空间研究（深空）（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 333
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 32300.0,
+    "upper_mhz": 33000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 334
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 33000.0,
+    "upper_mhz": 33400.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 335
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 33400.0,
+    "upper_mhz": 34200.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 336
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 34200.0,
+    "upper_mhz": 34700.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "空间研究（深空）（地对空）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 337
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 34700.0,
+    "upper_mhz": 35200.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "[空间研究]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 338
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 35200.0,
+    "upper_mhz": 35500.0,
+    "unit": "GHz",
+    "services": [
+      "气象辅助",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 339
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 35500.0,
+    "upper_mhz": 36000.0,
+    "unit": "GHz",
+    "services": [
+      "气象辅助",
+      "卫星地球探测（有源）",
+      "无线电定位",
+      "空间研究（有源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 340
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 36000.0,
+    "upper_mhz": 37000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "固定",
+      "移动",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 341
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 37000.0,
+    "upper_mhz": 37500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动（航空移动",
+      "空间研究（空对"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 342
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 37500.0,
+    "upper_mhz": 38000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对",
+      "移动（航空移动",
+      "空间研究（空对",
+      "[卫星地球探测"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 343
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 38000.0,
+    "upper_mhz": 39500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对",
+      "移动",
+      "[卫星地球探测"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 344
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 39500.0,
+    "upper_mhz": 40000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "卫星移动（空对",
+      "卫星固定（空对",
+      "[卫星地球探测"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 345
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 40000.0,
+    "upper_mhz": 40500.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（地对空）",
+      "固定",
+      "移动",
+      "卫星移动（空对地）",
+      "空间研究（地对空）",
+      "卫星固定（空对地）",
+      "[卫星地球探测（空对地）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 346
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 40500.0,
+    "upper_mhz": 42500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "陆地移动",
+      "广播",
+      "卫星广播",
+      "[航空移动]",
+      "[水上移动]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 347
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 42500.0,
+    "upper_mhz": 43500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空",
+      "移动（航空移动除",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 348
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 43500.0,
+    "upper_mhz": 47000.0,
+    "unit": "GHz",
+    "services": [
+      "移动",
+      "卫星移动",
+      "无线电导航",
+      "卫星无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 349
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 47000.0,
+    "upper_mhz": 47200.0,
+    "unit": "GHz",
+    "services": [
+      "业余",
+      "卫星业余"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 350
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 47200.0,
+    "upper_mhz": 50200.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 351
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 52600.0,
+    "upper_mhz": 54250.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 352
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 54250.0,
+    "upper_mhz": 55780.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "卫星间",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 353
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 55780.0,
+    "upper_mhz": 58200.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "固定",
+      "卫星间",
+      "移动",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 354
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 58200.0,
+    "upper_mhz": 59000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源） 卫",
+      "固定 固",
+      "移动 移",
+      "空间研究（无源） 空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 355
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 59000.0,
+    "upper_mhz": 59300.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源） 卫",
+      "固定 固",
+      "卫星间 卫",
+      "移动 移",
+      "无线电定位 无",
+      "空间研究（无源） 空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 356
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 59300.0,
+    "upper_mhz": 61000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "移动",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 357
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 61000.0,
+    "upper_mhz": 61500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "移动",
+      "无线电定位",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 358
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 61500.0,
+    "upper_mhz": 64000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "移动",
+      "无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 359
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 64000.0,
+    "upper_mhz": 65000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "移动（航空移动除外）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 360
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 65000.0,
+    "upper_mhz": 66000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测",
+      "固定",
+      "卫星间",
+      "移动（航空移动除外）",
+      "空间研究"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 361
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 66000.0,
+    "upper_mhz": 71000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星间",
+      "移动",
+      "卫星移动",
+      "无线电导航",
+      "卫星无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 362
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 71000.0,
+    "upper_mhz": 74000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动",
+      "卫星移动（空对地）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 363
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 74000.0,
+    "upper_mhz": 75500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动",
+      "广播",
+      "卫星广播",
+      "[空间研究（空对地）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 364
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 75500.0,
+    "upper_mhz": 76000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动",
+      "广播",
+      "卫星广播",
+      "[空间研究（空对地）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 365
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 76000.0,
+    "upper_mhz": 77500.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "射电天文",
+      "[业余]",
+      "[卫星业余]",
+      "[空间研究（空对地）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 366
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 77500.0,
+    "upper_mhz": 78000.0,
+    "unit": "GHz",
+    "services": [
+      "业余",
+      "卫星业余",
+      "无线电定位",
+      "[射电天文]",
+      "[空间研究（空对地）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 367
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 78000.0,
+    "upper_mhz": 79000.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "[业余]",
+      "[卫星业余]",
+      "[空间研究（空对地）]",
+      "[射电天文]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 368
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 79000.0,
+    "upper_mhz": 81000.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位 无线",
+      "射电天文 射电",
+      "[业余] [业",
+      "[卫星业余] [卫",
+      "[空间研究（空对地）] [空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 369
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 81000.0,
+    "upper_mhz": 84000.0,
+    "unit": "GHz",
+    "services": [
+      "固定 固定",
+      "卫星固定（地对空） 卫星",
+      "移动 移动",
+      "卫星移动（地对空） 卫星",
+      "射电天文 射电",
+      "[空间研究（空对地）] [空"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 370
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 84000.0,
+    "upper_mhz": 86000.0,
+    "unit": "GHz",
+    "services": [
+      "固定 固定",
+      "移动 移动",
+      "卫星固定（地对空） 卫星",
+      "射电天文 射电"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 371
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 86000.0,
+    "upper_mhz": 92000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源） 卫星",
+      "射电天文 射电",
+      "空间研究（无源） 空间"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 372
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 92000.0,
+    "upper_mhz": 94000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "无线电定位",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 373
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 94000.0,
+    "upper_mhz": 94100.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（有源）",
+      "无线电定位",
+      "空间研究（有源）",
+      "[射电天文]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 374
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 94100.0,
+    "upper_mhz": 95000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "无线电定位",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 375
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 95000.0,
+    "upper_mhz": 100000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "无线电定位",
+      "射电天文",
+      "无线电导航",
+      "卫星无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 376
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 100000.0,
+    "upper_mhz": 102000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "空间研究（无源）",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 377
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 102000.0,
+    "upper_mhz": 105000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 378
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 105000.0,
+    "upper_mhz": 109500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 379
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 109500.0,
+    "upper_mhz": 111800.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 380
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 111800.0,
+    "upper_mhz": 114250.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 381
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 114250.0,
+    "upper_mhz": 116000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 382
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 116000.0,
+    "upper_mhz": 122000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "卫星间",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 383
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 122000.0,
+    "upper_mhz": 122250.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "卫星间",
+      "空间研究（无源）",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 384
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 122250.0,
+    "upper_mhz": 123000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "移动",
+      "[业余]",
+      "[工业、科学和医疗（ISM）]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 385
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 123000.0,
+    "upper_mhz": 130000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星固定（空对地）",
+      "卫星移动（空对地）",
+      "无线电导航",
+      "卫星无线电导航",
+      "[射电天文]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 386
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 130000.0,
+    "upper_mhz": 134000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（有源）",
+      "固定",
+      "卫星间",
+      "移动",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 387
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 134000.0,
+    "upper_mhz": 136000.0,
+    "unit": "GHz",
+    "services": [
+      "业余",
+      "卫星业余",
+      "[射电天文]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 388
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5000.0,
+    "upper_mhz": 151500.0,
+    "unit": "GHz",
+    "services": [
+      "射电天文 射电天文",
+      "卫星地球探测（无源） 卫星地球探",
+      "空间研究（无源） 空间研究（"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 389
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5000.0,
+    "upper_mhz": 155500.0,
+    "unit": "GHz",
+    "services": [
+      "固定 固定",
+      "移动 移动",
+      "射电天文 射电天文",
+      "无线电定位 无线电定位"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 390
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 5500.0,
+    "upper_mhz": 158500.0,
+    "unit": "GHz",
+    "services": [
+      "固定 固定",
+      "射电天文 移动",
+      "移动 射电"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 391
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 8500.0,
+    "upper_mhz": 164000.0,
+    "unit": "GHz",
+    "services": [
+      "固定 固定",
+      "卫星固定（空对地） 卫星",
+      "移动 移动",
+      "卫星移动（空对地） 卫星"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 392
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 4000.0,
+    "upper_mhz": 167000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源） 卫星",
+      "射电天文 射电",
+      "空间研究（无源） 空间"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 393
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 7000.0,
+    "upper_mhz": 174500.0,
+    "unit": "GHz",
+    "services": [
+      "固定 固定",
+      "卫星固定（空对地） 卫星",
+      "卫星间 移动",
+      "移动 卫星"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 394
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 174500.0,
+    "upper_mhz": 174800.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "移动"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 395
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 174800.0,
+    "upper_mhz": 182000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "卫星间",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 396
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 182000.0,
+    "upper_mhz": 185000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 397
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 185000.0,
+    "upper_mhz": 190000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星间",
+      "卫星地球探测（无源）",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 398
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 190000.0,
+    "upper_mhz": 191800.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 399
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 191800.0,
+    "upper_mhz": 200000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星间",
+      "移动",
+      "卫星移动",
+      "无线电导航",
+      "卫星无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 400
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 200000.0,
+    "upper_mhz": 209000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "空间研究（无源）",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 401
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 209000.0,
+    "upper_mhz": 217000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空）",
+      "移动",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 402
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 217000.0,
+    "upper_mhz": 226000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空）",
+      "移动",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 403
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 226000.0,
+    "upper_mhz": 231500.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "射电天文",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 404
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 231500.0,
+    "upper_mhz": 232000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 405
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 232000.0,
+    "upper_mhz": 235000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（空对地）",
+      "移动",
+      "[无线电定位]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 406
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 235000.0,
+    "upper_mhz": 238000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "卫星固定（空对地）",
+      "空间研究（无源）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 407
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 38000.0,
+    "upper_mhz": 240000.0,
+    "unit": "GHz",
+    "services": [
+      "固定 固",
+      "卫星固定（空对地） 卫",
+      "移动 移",
+      "无线电定位 无",
+      "无线电导航 无",
+      "卫星无线电导航 卫"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 408
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 40000.0,
+    "upper_mhz": 241000.0,
+    "unit": "GHz",
+    "services": [
+      "固定 固",
+      "移动 移",
+      "无线电定位 无"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 409
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 41000.0,
+    "upper_mhz": 244000.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位 无",
+      "射电天文 射",
+      "[业余] [",
+      "[卫星业余] ["
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 410
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 44000.0,
+    "upper_mhz": 246000.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "射电天文",
+      "[工业、科学和医疗（ISM）]",
+      "[业余]",
+      "[卫星业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 411
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 46000.0,
+    "upper_mhz": 248000.0,
+    "unit": "GHz",
+    "services": [
+      "无线电定位",
+      "射电天文",
+      "[业余]",
+      "[卫星业余]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 412
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 248000.0,
+    "upper_mhz": 250000.0,
+    "unit": "GHz",
+    "services": [
+      "业余",
+      "卫星业余",
+      "[射电天文]"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 413
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 250000.0,
+    "upper_mhz": 252000.0,
+    "unit": "GHz",
+    "services": [
+      "卫星地球探测（无源）",
+      "空间研究（无源）",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 414
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 252000.0,
+    "upper_mhz": 265000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "移动",
+      "卫星移动（地对空）",
+      "射电天文",
+      "无线电导航",
+      "卫星无线电导航"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 415
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 265000.0,
+    "upper_mhz": 275000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "卫星固定（地对空）",
+      "移动",
+      "射电天文"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 416
+  },
+  {
+    "region": "MO",
+    "lower_mhz": 275000.0,
+    "upper_mhz": 3000000.0,
+    "unit": "GHz",
+    "services": [
+      "（待规划）"
+    ],
+    "footnotes": [],
+    "source": "无线电频率划分规定.pdf 第33-142页",
+    "sort_order": 417
+  }
+]

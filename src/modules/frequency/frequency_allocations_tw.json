@@ -1,0 +1,7639 @@
+[
+  {
+    "region": "TW",
+    "lower_mhz": 0.0,
+    "upper_mhz": 0.0083,
+    "unit": "kHz",
+    "services": [
+      "未分配"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 0
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.0083,
+    "upper_mhz": 0.009000000000000001,
+    "unit": "kHz",
+    "services": [
+      "氣象輔助"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 1
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.009000000000000001,
+    "upper_mhz": 0.011300000000000001,
+    "unit": "kHz",
+    "services": [
+      "無線電助航",
+      "氣象輔助"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 2
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.011300000000000001,
+    "upper_mhz": 0.014,
+    "unit": "kHz",
+    "services": [
+      "無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 3
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.014,
+    "upper_mhz": 0.01995,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 4
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.01995,
+    "upper_mhz": 0.020050000000000002,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號（20kHz）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 5
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.020050000000000002,
+    "upper_mhz": 0.04,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 6
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.04,
+    "upper_mhz": 0.07,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動",
+      "標準頻率與時間信號"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 7
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.07,
+    "upper_mhz": 0.07200000000000001,
+    "unit": "kHz",
+    "services": [
+      "無線電助航",
+      "固定",
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 8
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.07200000000000001,
+    "upper_mhz": 0.084,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動",
+      "無線電助航",
+      "標準頻率與時間信號"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 9
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.084,
+    "upper_mhz": 0.08600000000000001,
+    "unit": "kHz",
+    "services": [
+      "無線電助航",
+      "固定",
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 10
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.08600000000000001,
+    "upper_mhz": 0.09,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動",
+      "無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 11
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.09,
+    "upper_mhz": 0.11,
+    "unit": "kHz",
+    "services": [
+      "無線電助航",
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 12
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.11,
+    "upper_mhz": 0.112,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動",
+      "無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 13
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.112,
+    "upper_mhz": 0.1176,
+    "unit": "kHz",
+    "services": [
+      "無線電助航",
+      "固定",
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 14
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.1176,
+    "upper_mhz": 0.126,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動",
+      "無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 15
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.126,
+    "upper_mhz": 0.129,
+    "unit": "kHz",
+    "services": [
+      "無線電助航",
+      "固定",
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 16
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.129,
+    "upper_mhz": 0.1357,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動",
+      "無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 17
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.1357,
+    "upper_mhz": 0.1378,
+    "unit": "kHz",
+    "services": [
+      "固定餘在不",
+      "無線電助航",
+      "業餘"
+    ],
+    "footnotes": [
+      "135.7-137.8 WRC-07 決議供業",
+      "水上行動我國亦依此規"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 18
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.1378,
+    "upper_mhz": 0.16,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動",
+      "無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 19
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.16,
+    "upper_mhz": 0.19,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 20
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.19,
+    "upper_mhz": 0.2,
+    "unit": "kHz",
+    "services": [
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 21
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.2,
+    "upper_mhz": 0.28500000000000003,
+    "unit": "kHz",
+    "services": [
+      "航空無線電助航",
+      "航空行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 22
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.28500000000000003,
+    "upper_mhz": 0.325,
+    "unit": "kHz",
+    "services": [
+      "航空無線電助航",
+      "水上無線電助航（無線電示標）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 23
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.325,
+    "upper_mhz": 0.405,
+    "unit": "kHz",
+    "services": [
+      "航空無線電助航",
+      "航空行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 24
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.405,
+    "upper_mhz": 0.41500000000000004,
+    "unit": "kHz",
+    "services": [
+      "無線電助航",
+      "航空行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 25
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.41500000000000004,
+    "upper_mhz": 0.47200000000000003,
+    "unit": "kHz",
+    "services": [
+      "水上行動",
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 26
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.47200000000000003,
+    "upper_mhz": 0.47900000000000004,
+    "unit": "kHz",
+    "services": [
+      "水上行動",
+      "航空無線電助航",
+      "業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 27
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.47900000000000004,
+    "upper_mhz": 0.495,
+    "unit": "kHz",
+    "services": [
+      "水上行動",
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 28
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.495,
+    "upper_mhz": 0.505,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 29
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.505,
+    "upper_mhz": 0.5265,
+    "unit": "kHz",
+    "services": [
+      "水上行動",
+      "航空無線電助航",
+      "航空行動",
+      "陸地行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 30
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 0.5265,
+    "upper_mhz": 1.6065,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [
+      "供 AM 廣播使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 31
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1.6065,
+    "upper_mhz": 1.8,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位",
+      "無線電助航"
+    ],
+    "footnotes": [
+      "1665 - 1789 供有線電話無線主"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 32
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1.8,
+    "upper_mhz": 1.9000000000000001,
+    "unit": "kHz",
+    "services": [
+      "業餘",
+      "固定"
+    ],
+    "footnotes": [
+      "1800 - 1900 供業餘無線電使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 33
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1.9000000000000001,
+    "upper_mhz": 2.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電助航",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 34
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.0,
+    "upper_mhz": 2.065,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 35
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.065,
+    "upper_mhz": 2.107,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 36
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.107,
+    "upper_mhz": 2.17,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 37
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.17,
+    "upper_mhz": 2.1735,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 38
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.1735,
+    "upper_mhz": 2.1905,
+    "unit": "kHz",
+    "services": [
+      "行動（遇險與呼叫）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 39
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.1905,
+    "upper_mhz": 2.194,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 40
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.194,
+    "upper_mhz": 2.3000000000000003,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 41
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.3000000000000003,
+    "upper_mhz": 2.495,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 42
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.495,
+    "upper_mhz": 2.501,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "（2500kHz）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 43
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.501,
+    "upper_mhz": 2.5020000000000002,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 44
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.5020000000000002,
+    "upper_mhz": 2.505,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 45
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.505,
+    "upper_mhz": 2.85,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 46
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2.85,
+    "upper_mhz": 3.025,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 47
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3.025,
+    "upper_mhz": 3.1550000000000002,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 48
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3.1550000000000002,
+    "upper_mhz": 3.2,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 49
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3.2,
+    "upper_mhz": 3.23,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "航空行動（R）除",
+      "外",
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 50
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3.23,
+    "upper_mhz": 3.4,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 51
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3.4,
+    "upper_mhz": 3.5,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 52
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3.5,
+    "upper_mhz": 3.9,
+    "unit": "kHz",
+    "services": [
+      "業餘餘無",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [
+      "3500 - 3512.5, 3550 - 3562.5 供業"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 53
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3.9,
+    "upper_mhz": 3.95,
+    "unit": "kHz",
+    "services": [
+      "航空行動",
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 54
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3.95,
+    "upper_mhz": 4.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 55
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.0,
+    "upper_mhz": 4.063,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動"
+    ],
+    "footnotes": [
+      "4000 - 4063 供船舶行動通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 56
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.063,
+    "upper_mhz": 4.438,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 57
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.438,
+    "upper_mhz": 4.488,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 58
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.488,
+    "upper_mhz": 4.65,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 59
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.65,
+    "upper_mhz": 4.7,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 60
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.7,
+    "upper_mhz": 4.75,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 61
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.75,
+    "upper_mhz": 4.8500000000000005,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "廣播",
+      "陸地行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 62
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.8500000000000005,
+    "upper_mhz": 4.995,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "陸地行動",
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 63
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4.995,
+    "upper_mhz": 5.003,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "（5000kHz）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 64
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.003,
+    "upper_mhz": 5.005,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 65
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.005,
+    "upper_mhz": 5.0600000000000005,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 66
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.0600000000000005,
+    "upper_mhz": 5.25,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 67
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.25,
+    "upper_mhz": 5.275,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 68
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.275,
+    "upper_mhz": 5.3515,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 69
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.3515,
+    "upper_mhz": 5.3665,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 70
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.3665,
+    "upper_mhz": 5.45,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 71
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.45,
+    "upper_mhz": 5.48,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "航空行動（OR）",
+      "陸地行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 72
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.48,
+    "upper_mhz": 5.68,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 73
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.68,
+    "upper_mhz": 5.73,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 74
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.73,
+    "upper_mhz": 5.9,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 75
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5.9,
+    "upper_mhz": 6.2,
+    "unit": "kHz",
+    "services": [
+      "廣播固定"
+    ],
+    "footnotes": [
+      "5900 - 5950 WARC-92 決議現有",
+      "4月1日前遷讓供國際高頻廣",
+      "播使用我國依業者需求開放",
+      "使用。WRC-07決議此頻段在不",
+      "妨害廣播下可供固定及行動",
+      "使用航空行動(R)除外"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 76
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 6.2,
+    "upper_mhz": 6.525,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 77
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 6.525,
+    "upper_mhz": 6.6850000000000005,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 78
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 6.6850000000000005,
+    "upper_mhz": 6.765000000000001,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 79
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 6.765000000000001,
+    "upper_mhz": 7.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 80
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7.0,
+    "upper_mhz": 7.1000000000000005,
+    "unit": "kHz",
+    "services": [
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 81
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7.1000000000000005,
+    "upper_mhz": 7.2,
+    "unit": "kHz",
+    "services": [
+      "業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 82
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7.2,
+    "upper_mhz": 7.3,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 83
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7.3,
+    "upper_mhz": 7.45,
+    "unit": "kHz",
+    "services": [
+      "廣播固定",
+      "定及行動通信將於公元2009年3"
+    ],
+    "footnotes": [
+      "7300 - 7350 WARC-92 決議現有",
+      "年4月1日前遷讓供國際高頻",
+      "廣播使用我國依業者需求開放",
+      "使用。WRC-07決議此頻段在不",
+      "妨害廣播下可供固定及陸地行",
+      "動通信使用。",
+      "月29日前遷讓供國際高頻廣播",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 84
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7.45,
+    "upper_mhz": 8.1,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 85
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8.1,
+    "upper_mhz": 8.195,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 86
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8.195,
+    "upper_mhz": 8.815,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 87
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8.815,
+    "upper_mhz": 8.965,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 88
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8.965,
+    "upper_mhz": 9.040000000000001,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 89
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9.040000000000001,
+    "upper_mhz": 9.305,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 90
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9.305,
+    "upper_mhz": 9.355,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 91
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9.355,
+    "upper_mhz": 9.4,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 92
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9.4,
+    "upper_mhz": 9.9,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [
+      "9400 - 9500 WARC-92 決議現有",
+      "1日前遷讓供國際高頻廣播使",
+      "用我國依業者需求開放使用。",
+      "WRC-07決議此頻段在不妨害",
+      "廣播下可供固定通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 93
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9.9,
+    "upper_mhz": 9.995000000000001,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 94
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9.995000000000001,
+    "upper_mhz": 10.003,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "（10000kHz）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 95
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10.003,
+    "upper_mhz": 10.005,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 96
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10.005,
+    "upper_mhz": 10.1,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 97
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10.1,
+    "upper_mhz": 10.13,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 98
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10.13,
+    "upper_mhz": 10.15,
+    "unit": "kHz",
+    "services": [
+      "業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 99
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10.15,
+    "upper_mhz": 11.175,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 100
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 11.175,
+    "upper_mhz": 11.275,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 101
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 11.275,
+    "upper_mhz": 11.4,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 102
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 11.4,
+    "upper_mhz": 11.6,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 103
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 11.6,
+    "upper_mhz": 12.1,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [
+      "11600 - 11650 頻段內行動、航空",
+      "信WARC-92決議將於公元",
+      "2007年4月1日前遷讓供國際",
+      "高頻廣播使用我國依業者需求",
+      "開放使用",
+      "WRC-07決議此頻段在不妨害",
+      "廣播下可供固定通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 104
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 12.1,
+    "upper_mhz": 12.23,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 105
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 12.23,
+    "upper_mhz": 13.200000000000001,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 106
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13.200000000000001,
+    "upper_mhz": 13.26,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 107
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13.26,
+    "upper_mhz": 13.36,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 108
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13.36,
+    "upper_mhz": 13.41,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 109
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13.41,
+    "upper_mhz": 13.450000000000001,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 110
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13.450000000000001,
+    "upper_mhz": 13.55,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動航空行動（R）除",
+      "外",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 111
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13.55,
+    "upper_mhz": 13.57,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [
+      "135607 供工、科、醫用設備使"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 112
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13.57,
+    "upper_mhz": 13.870000000000001,
+    "unit": "kHz",
+    "services": [
+      "廣播",
+      "於公元2007年4月1日前遷讓",
+      "航空行動(R)除外"
+    ],
+    "footnotes": [
+      "13570 - 13600, 13800 - 13870",
+      "供國際高頻廣播使用我國依業",
+      "者需求開放使用",
+      "WRC-07決議此頻段在不妨害",
+      "廣播下可供固定及行動使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 113
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13.870000000000001,
+    "upper_mhz": 14.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 114
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14.0,
+    "upper_mhz": 14.25,
+    "unit": "kHz",
+    "services": [
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 115
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14.25,
+    "upper_mhz": 14.35,
+    "unit": "kHz",
+    "services": [
+      "業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 116
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14.35,
+    "upper_mhz": 14.99,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 117
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14.99,
+    "upper_mhz": 15.005,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "（15000kHz）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 118
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15.005,
+    "upper_mhz": 15.01,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 119
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15.01,
+    "upper_mhz": 15.1,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 120
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15.1,
+    "upper_mhz": 15.8,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [
+      "15600 - 15800 WARC-92 決議現",
+      "月1日前遷讓供國際高頻廣播",
+      "使用我國依業者需求開放使",
+      "用。WRC-07決議此頻段在不妨",
+      "害廣播下可供固定通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 121
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15.8,
+    "upper_mhz": 16.1,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 122
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 16.1,
+    "upper_mhz": 16.2,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 123
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 16.2,
+    "upper_mhz": 16.36,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 124
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 16.36,
+    "upper_mhz": 17.41,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 125
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 17.41,
+    "upper_mhz": 17.48,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 126
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 17.48,
+    "upper_mhz": 17.900000000000002,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [
+      "17480 - 17550 WARC-92 決議現",
+      "月1日前遷讓供國際高頻廣播",
+      "使用我國依業者需求開放使",
+      "用。WRC-07決議此頻段在不妨",
+      "害廣播下可供固定通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 127
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 17.900000000000002,
+    "upper_mhz": 17.97,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 128
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 17.97,
+    "upper_mhz": 18.03,
+    "unit": "kHz",
+    "services": [
+      "航空行動（OR）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 129
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18.03,
+    "upper_mhz": 18.052,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 130
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18.052,
+    "upper_mhz": 18.068,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 131
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18.068,
+    "upper_mhz": 18.168,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [
+      "18068 - 18168 供業餘無線電使"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 132
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18.168,
+    "upper_mhz": 18.78,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 133
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18.78,
+    "upper_mhz": 18.900000000000002,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 134
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18.900000000000002,
+    "upper_mhz": 19.02,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [
+      "WARC-92 決議供國際高頻廣播",
+      "妨害廣播下可供固定通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 135
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 19.02,
+    "upper_mhz": 19.68,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 136
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 19.68,
+    "upper_mhz": 19.8,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 137
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 19.8,
+    "upper_mhz": 19.990000000000002,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 138
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 19.990000000000002,
+    "upper_mhz": 19.995,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 139
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 19.995,
+    "upper_mhz": 20.01,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "（20000kHz）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 140
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 20.01,
+    "upper_mhz": 21.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 141
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 21.0,
+    "upper_mhz": 21.45,
+    "unit": "kHz",
+    "services": [
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 142
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 21.45,
+    "upper_mhz": 21.85,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 143
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 21.85,
+    "upper_mhz": 21.924,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [
+      "21870 - 21924 WRC-95 決議供固"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 144
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 21.924,
+    "upper_mhz": 22.0,
+    "unit": "kHz",
+    "services": [
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 145
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 22.0,
+    "upper_mhz": 22.855,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 146
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 22.855,
+    "upper_mhz": 23.0,
+    "unit": "kHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 147
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 23.0,
+    "upper_mhz": 23.2,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 148
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 23.2,
+    "upper_mhz": 23.35,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "航空行動（OR）"
+    ],
+    "footnotes": [
+      "WRC-95 決議供固定通信（關於"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 149
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 23.35,
+    "upper_mhz": 24.0,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 150
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24.0,
+    "upper_mhz": 24.45,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "陸地行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 151
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24.45,
+    "upper_mhz": 24.6,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "陸地行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 152
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24.6,
+    "upper_mhz": 24.89,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "陸地行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 153
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24.89,
+    "upper_mhz": 24.990000000000002,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [
+      "24890 - 24990 供業餘無線電使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 154
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24.990000000000002,
+    "upper_mhz": 25.005,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "（25000kHz）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 155
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 25.005,
+    "upper_mhz": 25.01,
+    "unit": "kHz",
+    "services": [
+      "標準頻率與時間信號",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 156
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 25.01,
+    "upper_mhz": 25.07,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 157
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 25.07,
+    "upper_mhz": 25.21,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 158
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 25.21,
+    "upper_mhz": 25.55,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 159
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 25.55,
+    "upper_mhz": 25.67,
+    "unit": "kHz",
+    "services": [
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 160
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 25.67,
+    "upper_mhz": 26.1,
+    "unit": "kHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 161
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 26.1,
+    "upper_mhz": 26.175,
+    "unit": "kHz",
+    "services": [
+      "水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 162
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 26.175,
+    "upper_mhz": 26.2,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 163
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 26.2,
+    "upper_mhz": 26.35,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 164
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 26.35,
+    "upper_mhz": 27.5,
+    "unit": "kHz",
+    "services": [
+      "固定",
+      "行動",
+      "26995、27045、27095、27120",
+      "4W以下地表模型遙控器、0.75W",
+      "以下航空模型遙控器（低功率射"
+    ],
+    "footnotes": [
+      "27120163 供工、科、醫用設備",
+      "之條件下使用",
+      "段無線電對講機使用",
+      "27136、27145、27195、27245供",
+      "頻電機）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 165
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 27.5,
+    "upper_mhz": 28.0,
+    "unit": "MHz",
+    "services": [
+      "氣象輔助",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 166
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 28.0,
+    "upper_mhz": 29.7,
+    "unit": "MHz",
+    "services": [
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [
+      "28.0-29.7 供業餘無線電使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 167
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 29.7,
+    "upper_mhz": 30.005,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 168
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 30.005,
+    "upper_mhz": 30.01,
+    "unit": "MHz",
+    "services": [
+      "太空作業（衛星識別）",
+      "固定",
+      "行動",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 169
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 30.01,
+    "upper_mhz": 37.5,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 170
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 37.5,
+    "upper_mhz": 38.25,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 171
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 38.25,
+    "upper_mhz": 39.5,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 172
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 39.5,
+    "upper_mhz": 39.986,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 173
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 39.986,
+    "upper_mhz": 40.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 174
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 40.0,
+    "upper_mhz": 40.02,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 175
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 40.02,
+    "upper_mhz": 40.98,
+    "unit": "MHz",
+    "services": [
+      "行動之條件"
+    ],
+    "footnotes": [
+      "40.680.02 供工、科、醫用設備",
+      "固定使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 176
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 40.98,
+    "upper_mhz": 41.015,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 177
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 41.015,
+    "upper_mhz": 47.0,
+    "unit": "MHz",
+    "services": [
+      "固定有線電",
+      "行動"
+    ],
+    "footnotes": [
+      "46.610 - 46.970, 49.670 - 49.970 供",
+      "[46/49MHz]使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 178
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 47.0,
+    "upper_mhz": 50.0,
+    "unit": "MHz",
+    "services": [
+      "固定主副機",
+      "行動",
+      "廣播"
+    ],
+    "footnotes": [
+      "49.830 - 49.890 供有線電話無線"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 179
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 50.0,
+    "upper_mhz": 54.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "業餘"
+    ],
+    "footnotes": [
+      "50 - 50.15 供業餘無線電使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 180
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 54.0,
+    "upper_mhz": 68.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 181
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 68.0,
+    "upper_mhz": 74.8,
+    "unit": "MHz",
+    "services": [
+      "固定型遙控",
+      "用",
+      "行動"
+    ],
+    "footnotes": [
+      "72 - 72.99 供 0.75W 以下航空模"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 182
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 74.8,
+    "upper_mhz": 75.2,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 183
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 75.2,
+    "upper_mhz": 75.4,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 184
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 75.4,
+    "upper_mhz": 87.0,
+    "unit": "MHz",
+    "services": [
+      "固定模型",
+      "行動"
+    ],
+    "footnotes": [
+      "75.41 - 75.99 供 0.75W 以下地表",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 185
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 87.0,
+    "upper_mhz": 100.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "廣播"
+    ],
+    "footnotes": [
+      "88 - 108 供 FM 廣播使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 186
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 100.0,
+    "upper_mhz": 108.0,
+    "unit": "MHz",
+    "services": [
+      "廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 187
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 108.0,
+    "upper_mhz": 117.975,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航（R",
+      "的導航資料傳送"
+    ],
+    "footnotes": [
+      "WRC-03 決 議亦 分配 航空行動"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 188
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 117.975,
+    "upper_mhz": 137.0,
+    "unit": "MHz",
+    "services": [
+      "航空行動（R）1.",
+      "121.5之輔助頻率。",
+      "2.依ITU對航空行動通信用於遇"
+    ],
+    "footnotes": [
+      "WRC-07 決議:",
+      "險及安全之規定水上行動亦",
+      "可使用121.5,123.1頻率"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 189
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 137.0,
+    "upper_mhz": 138.0,
+    "unit": "MHz",
+    "services": [
+      "動通信（限於非同步衛星系統）",
+      "太空作業（太空對地球）",
+      "衛星氣象（太空對地球）",
+      "太空研究（太空對地球）",
+      "衛星行動（太空對地球）",
+      "固定",
+      "行動",
+      "航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [
+      "WRC-97 決議供衛星行",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 190
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 137.025,
+    "upper_mhz": 137.175,
+    "unit": "MHz",
+    "services": [
+      "太空作業（太空對地球）",
+      "衛星氣象（太空對地球）",
+      "太空研究（太空對地球）",
+      "衛星行動（太空對地球）",
+      "固定",
+      "行動航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 191
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 137.0,
+    "upper_mhz": 138.0,
+    "unit": "MHz",
+    "services": [
+      "動通信（限於非同步衛星系統）",
+      "太空作業（太空對地球）",
+      "衛星氣象（太空對地球）",
+      "太空研究（太空對地球）",
+      "衛星行動（太空對地球）",
+      "固定",
+      "行動航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [
+      "WRC-97 決議供衛星行",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 192
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 137.825,
+    "upper_mhz": 138.0,
+    "unit": "MHz",
+    "services": [
+      "太空作業（太空對地球）",
+      "衛星氣象（太空對地球）",
+      "太空研究（太空對地球）",
+      "衛星行動（太空對地球）",
+      "固定",
+      "行動",
+      "航空行動（R）除",
+      "外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 193
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 138.0,
+    "upper_mhz": 143.6,
+    "unit": "MHz",
+    "services": [
+      "固定無線",
+      "行動",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [
+      "139.20875 - 139.84625 供計程車"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 194
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 143.6,
+    "upper_mhz": 143.65,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 195
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 143.65,
+    "upper_mhz": 144.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 196
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 144.0,
+    "upper_mhz": 146.0,
+    "unit": "MHz",
+    "services": [
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [
+      "144 - 146 供業餘無線電使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 197
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 146.0,
+    "upper_mhz": 148.0,
+    "unit": "MHz",
+    "services": [
+      "業餘",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 198
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 148.0,
+    "upper_mhz": 149.9,
+    "unit": "MHz",
+    "services": [
+      "固定行",
+      "行動",
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [
+      "148 - 150.05 WRC-97 決議供衛星",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 199
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 149.9,
+    "upper_mhz": 150.05,
+    "unit": "MHz",
+    "services": [
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 200
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 150.05,
+    "upper_mhz": 156.4875,
+    "unit": "MHz",
+    "services": [
+      "固定1",
+      "行動"
+    ],
+    "footnotes": [
+      "156 - 157.45, 160.6 - 160.975 及",
+      "WRC-07決議"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 201
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 156.5625,
+    "upper_mhz": 156.7625,
+    "unit": "MHz",
+    "services": [
+      "固定2.",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 202
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 156.7625,
+    "upper_mhz": 156.7875,
+    "unit": "MHz",
+    "services": [
+      "3.156.525為水上行動VHF無線電",
+      "衛星行動（地球對太空）",
+      "全頻率"
+    ],
+    "footnotes": [
+      "水上行動話（使用DSC）之國際遇險及"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 203
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 156.7875,
+    "upper_mhz": 156.8125,
+    "unit": "MHz",
+    "services": [
+      "水上行動（遇險與呼叫）W"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 204
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 156.8125,
+    "upper_mhz": 156.8375,
+    "unit": "MHz",
+    "services": [
+      "水上行動1",
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [
+      "156.8375 -157.45, 160.6 - 160.975,",
+      "先供水上行動通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 205
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 156.8375,
+    "upper_mhz": 157.1875,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 206
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 157.1875,
+    "upper_mhz": 157.3375,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 207
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 157.3375,
+    "upper_mhz": 161.7875,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 208
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 161.7875,
+    "upper_mhz": 161.9375,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星水上行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 209
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 161.9375,
+    "upper_mhz": 161.9625,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星水上行動（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 210
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 161.9625,
+    "upper_mhz": 161.9875,
+    "unit": "MHz",
+    "services": [
+      "水上行動",
+      "航空行動（航線外（OR））",
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 211
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 161.9875,
+    "upper_mhz": 162.0125,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星水上行動（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 212
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 162.0125,
+    "upper_mhz": 162.0375,
+    "unit": "MHz",
+    "services": [
+      "水上行動",
+      "航空行動（航線外（OR））",
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 213
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 162.0375,
+    "upper_mhz": 174.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 214
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 174.0,
+    "upper_mhz": 216.0,
+    "unit": "MHz",
+    "services": [
+      "廣播",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [
+      "210 - 216, 219 - 223 供數位廣播使"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 215
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 223.0,
+    "upper_mhz": 230.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "廣播",
+      "航空無線電助航",
+      "無線電定位"
+    ],
+    "footnotes": [
+      "227.1 - 227.4、229.4 - 230、231.0 -",
+      "線耳機使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 216
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 230.0,
+    "upper_mhz": 235.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 217
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 235.0,
+    "upper_mhz": 267.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 218
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 267.0,
+    "upper_mhz": 272.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空作業（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 219
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 272.0,
+    "upper_mhz": 273.0,
+    "unit": "MHz",
+    "services": [
+      "太空作業（太空對地球）",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 220
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 273.0,
+    "upper_mhz": 312.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 221
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 312.0,
+    "upper_mhz": 315.0,
+    "unit": "MHz",
+    "services": [
+      "固定（",
+      "行動",
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [
+      "WRC-97 決 議供 衛星 行動通信"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 222
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 315.0,
+    "upper_mhz": 322.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 223
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 322.0,
+    "upper_mhz": 328.6,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 224
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 328.6,
+    "upper_mhz": 335.4,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 225
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 335.4,
+    "upper_mhz": 387.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 226
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 387.0,
+    "upper_mhz": 390.0,
+    "unit": "MHz",
+    "services": [
+      "固定（",
+      "行動",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星行動通信"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 227
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 390.0,
+    "upper_mhz": 399.9,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 228
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 399.9,
+    "upper_mhz": 400.05,
+    "unit": "MHz",
+    "services": [
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [
+      "WRC-97決議供衛星行動通信",
+      "（限於非同步衛星系統）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 229
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 400.05,
+    "upper_mhz": 400.15,
+    "unit": "MHz",
+    "services": [
+      "衛星標準頻率與時間信號",
+      "（400.1MHz）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 230
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 400.15,
+    "upper_mhz": 401.0,
+    "unit": "MHz",
+    "services": [
+      "氣象輔助非",
+      "衛星氣象（太空對地球）",
+      "太空研究（太空對地球）",
+      "衛星行動（太空對地球）",
+      "太空作業（太空對地球）"
+    ],
+    "footnotes": [
+      "WRC-97 決議供衛星行動（限於",
+      "空人和飛行器通訊）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 231
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 401.0,
+    "upper_mhz": 402.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（地球對太空）（",
+      "RadiocommunicationService",
+      "MedRadio）（低功率射頻電機）使",
+      "氣象輔助用",
+      "衛星氣象（地球對太空）",
+      "太空作業（太空對地球）",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [
+      "401 - 406 供醫療通訊服務發射器"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 232
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 402.0,
+    "upper_mhz": 403.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（地球對太空）",
+      "氣象輔助",
+      "衛星氣象（地球對太空）",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 233
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 403.0,
+    "upper_mhz": 406.0,
+    "unit": "MHz",
+    "services": [
+      "氣象輔助",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 234
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 406.0,
+    "upper_mhz": 406.1,
+    "unit": "MHz",
+    "services": [
+      "衛星行動（地球對太空）標"
+    ],
+    "footnotes": [
+      "406 - 406.1 供緊急指位無線電示"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 235
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 406.1,
+    "upper_mhz": 410.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 236
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 410.0,
+    "upper_mhz": 420.0,
+    "unit": "MHz",
+    "services": [
+      "固定（",
+      "行動",
+      "太空研究（太空對太空）"
+    ],
+    "footnotes": [
+      "WARC-92 決議供太空研究使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 237
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 420.0,
+    "upper_mhz": 430.0,
+    "unit": "MHz",
+    "services": [
+      "固定4",
+      "據傳送器（低功率射頻電機）使",
+      "行動",
+      "用",
+      "無線電定位"
+    ],
+    "footnotes": [
+      "429.1750 - 429.2375, 429.8125 -"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 238
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 430.0,
+    "upper_mhz": 432.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "業餘"
+    ],
+    "footnotes": [
+      "430 - 432 供業餘無線電使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 239
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 432.0,
+    "upper_mhz": 438.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位用",
+      "業餘",
+      "衛星地球探測（主動式）"
+    ],
+    "footnotes": [
+      "432 - 440 供業餘無線電在次要使"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 240
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 438.0,
+    "upper_mhz": 440.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 241
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 440.0,
+    "upper_mhz": 450.0,
+    "unit": "MHz",
+    "services": [
+      "固定下",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [
+      "449.7125 - 449.8250 供 0.01W 以",
+      "頻電機）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 242
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 450.0,
+    "upper_mhz": 460.0,
+    "unit": "MHz",
+    "services": [
+      "行動"
+    ],
+    "footnotes": [
+      "454 - 456, 459 - 460 WRC-97 決議",
+      "固定供",
+      "星系統）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 243
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 460.0,
+    "upper_mhz": 470.0,
+    "unit": "MHz",
+    "services": [
+      "固定低",
+      "行動",
+      "衛星氣象（太空對地球）"
+    ],
+    "footnotes": [
+      "467.5125 - 467.6750 供 1W 以下",
+      "頻電機）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 244
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 470.0,
+    "upper_mhz": 585.0,
+    "unit": "MHz",
+    "services": [
+      "固定工",
+      "行動頻",
+      "廣播4",
+      "話已終止暫予保留",
+      "及無線耳機於禁用警、消頻道及",
+      "不得干擾合法通信且須忍受合法"
+    ],
+    "footnotes": [
+      "480.050 - 480.400 供 0.01W 以下",
+      "-523.61875供計程車專用無線",
+      "電使用",
+      "526.4375原使用之中繼式無線電",
+      "通信干擾之條件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 245
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 585.0,
+    "upper_mhz": 610.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "廣播",
+      "無線電助航"
+    ],
+    "footnotes": [
+      "530 - 608 供無線電視使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 246
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 610.0,
+    "upper_mhz": 890.0,
+    "unit": "MHz",
+    "services": [
+      "固定7",
+      "行動使",
+      "廣播6",
+      "低功率無線電麥克風及無線耳機",
+      "於不得干擾行動通信且須忍受行"
+    ],
+    "footnotes": [
+      "703 - 803 供行動通信使用",
+      "動通信干擾之條件下使用",
+      "型讀表系統使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 247
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 890.0,
+    "upper_mhz": 942.0,
+    "unit": "MHz",
+    "services": [
+      "固定使",
+      "行動9",
+      "（低功率射頻電機）在次要條件",
+      "廣播",
+      "無線電定位"
+    ],
+    "footnotes": [
+      "885 - 915, 930 - 960 供行動通信",
+      "下使用",
+      "（RFID）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 248
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 942.0,
+    "upper_mhz": 960.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "上活動示標器在海上以次要條件",
+      "廣播使"
+    ],
+    "footnotes": [
+      "922 - 926 供國道高速公路收費系",
+      "統使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 249
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 960.0,
+    "upper_mhz": 1164.0,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "航空行動（R）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 250
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1164.0,
+    "upper_mhz": 1215.0,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "衛星無線電助航（太空對地球）",
+      "（太空對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 251
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1215.0,
+    "upper_mhz": 1240.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "衛星無線電助航（太空對地球）",
+      "（太空對太空）",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 252
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1240.0,
+    "upper_mhz": 1300.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "衛星無線電助航（太空對地球）",
+      "（太空對太空）",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）",
+      "業餘"
+    ],
+    "footnotes": [
+      "1260 - 1265 供業餘無線電使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 253
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1300.0,
+    "upper_mhz": 1350.0,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "無線電定位",
+      "衛星無線電助航（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 254
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1350.0,
+    "upper_mhz": 1400.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "用"
+    ],
+    "footnotes": [
+      "1390 - 1392 WRC-03 決議亦分配"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 255
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1400.0,
+    "upper_mhz": 1427.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 256
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1427.0,
+    "upper_mhz": 1429.0,
+    "unit": "MHz",
+    "services": [
+      "太空作業（地球對太空）",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 257
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1429.0,
+    "upper_mhz": 1452.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [
+      "1430 - 1432 WRC-03 決議亦分配"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 258
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1452.0,
+    "upper_mhz": 1492.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星廣播",
+      "廣播"
+    ],
+    "footnotes": [
+      "WARC-92 決議供數位聲音廣播"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 259
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1492.0,
+    "upper_mhz": 1518.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 260
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1518.0,
+    "upper_mhz": 1525.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 261
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1525.0,
+    "upper_mhz": 1544.0,
+    "unit": "MHz",
+    "services": [
+      "太空作業（太空對地球）",
+      "固定",
+      "衛星行動（太空對地球）",
+      "衛星地球探測",
+      "行動"
+    ],
+    "footnotes": [
+      "WRC-2000 決議可供",
+      "IMT-2000衛星通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 262
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1530.0,
+    "upper_mhz": 1535.0,
+    "unit": "MHz",
+    "services": [
+      "太空作業（太空對地球）",
+      "衛星行動（太空對地球）",
+      "衛星地球探測",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 263
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1535.0,
+    "upper_mhz": 1559.0,
+    "unit": "MHz",
+    "services": [
+      "衛星行動（太空對地球）星"
+    ],
+    "footnotes": [
+      "1555 - 1559 WARC-92 決議供衛",
+      "IMT-2000衛星通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 264
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1559.0,
+    "upper_mhz": 1610.0,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "衛星無線電助航（太空對地球）",
+      "（太空對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 265
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1610.0,
+    "upper_mhz": 1610.6,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航使"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星行動通信"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 266
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1610.0,
+    "upper_mhz": 1626.5,
+    "unit": "MHz",
+    "services": [
+      "衛星行動（地球對太空）",
+      "衛星無線電測定（地球對太",
+      "空）"
+    ],
+    "footnotes": [
+      "WRC-2000 決議可",
+      "供IMT-2000衛星通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 267
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1610.6,
+    "upper_mhz": 1613.8,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "衛星行動（地球對太空）",
+      "無線電天文",
+      "衛星無線電測定（地球對太",
+      "空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 268
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1613.8,
+    "upper_mhz": 1621.35,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航用",
+      "衛星行動（地球對太空）",
+      "衛星無線電測定（地球對太",
+      "空）",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [
+      "1616 - 1626.5 供衛星行動通信使"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 269
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1621.35,
+    "upper_mhz": 1626.5,
+    "unit": "MHz",
+    "services": [
+      "衛星水上行動（太空對地球）",
+      "航空無線電助航",
+      "衛星行動（地球對太空）",
+      "衛星無線電測定（地球對太",
+      "空）",
+      "衛星行動（太空對地球）",
+      "除外"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 270
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1631.5,
+    "upper_mhz": 1660.0,
+    "unit": "MHz",
+    "services": [
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [
+      "可供IMT-2000衛星通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 271
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1660.0,
+    "upper_mhz": 1660.5,
+    "unit": "MHz",
+    "services": [
+      "衛星行動（地球對太空）",
+      "無線電天文"
+    ],
+    "footnotes": [
+      "衛星行動通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 272
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1660.5,
+    "upper_mhz": 1668.0,
+    "unit": "MHz",
+    "services": [
+      "無線電天文",
+      "太空研究（被動式）",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 273
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1668.0,
+    "upper_mhz": 1668.4,
+    "unit": "MHz",
+    "services": [
+      "衛星行動（地球對太空）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 274
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1668.4,
+    "upper_mhz": 1670.0,
+    "unit": "MHz",
+    "services": [
+      "氣象輔助",
+      "固定",
+      "行動",
+      "衛星行動（地球對太空）",
+      "無線電天文"
+    ],
+    "footnotes": [
+      "1668.4 - 1675 WRC-03 決議氣象"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 275
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1670.0,
+    "upper_mhz": 1675.0,
+    "unit": "MHz",
+    "services": [
+      "氣象輔助",
+      "固定",
+      "衛星氣象（太空對地球）",
+      "行動",
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 276
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1675.0,
+    "upper_mhz": 1690.0,
+    "unit": "MHz",
+    "services": [
+      "氣象輔助",
+      "固定",
+      "衛星氣象（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 277
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1690.0,
+    "upper_mhz": 1700.0,
+    "unit": "MHz",
+    "services": [
+      "氣象輔助",
+      "衛星氣象（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 278
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1700.0,
+    "upper_mhz": 1710.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星氣象（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 279
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1710.0,
+    "upper_mhz": 1980.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "換機（WirelessPABX）及家用有",
+      "線電話無線主副機（Cordless"
+    ],
+    "footnotes": [
+      "1710 - 1885 WRC-07 決議可供",
+      "IMT-2000使用",
+      "通信使用",
+      "Phone）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 280
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 1980.0,
+    "upper_mhz": 2010.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "信且須忍受行動通信干擾之條件",
+      "行動",
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [
+      "1790 - 1805 供低功率無線電麥克",
+      "下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 281
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2010.0,
+    "upper_mhz": 2025.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [
+      "1885 - 1980, 2010 - 2025 WRC-",
+      "空平台（HAPS）使用",
+      "星行動通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 282
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2025.0,
+    "upper_mhz": 2110.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究（地球對太空）",
+      "（太空",
+      "對太空）",
+      "太空作業（地球對太空）",
+      "衛星地球探測（地球對太空）",
+      "（太空對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 283
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2110.0,
+    "upper_mhz": 2120.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "IMT-2000通信高空平台（HAPS）",
+      "太空研究（深太空）",
+      "（地球對太",
+      "空）"
+    ],
+    "footnotes": [
+      "2110 - 2200 計劃供 IMT-2000 使",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 284
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2120.0,
+    "upper_mhz": 2170.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 285
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2170.0,
+    "upper_mhz": 2200.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [
+      "2170 - 2200 WARC-92 決議供衛"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 286
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2200.0,
+    "upper_mhz": 2290.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "太空研究（太空對地球）",
+      "（太空",
+      "對太空）",
+      "太空作業（太空對地球）",
+      "衛星地球探測（太空對地球）",
+      "（太空對太空）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 287
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2290.0,
+    "upper_mhz": 2300.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究（深太空）",
+      "（太空對地",
+      "球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 288
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2300.0,
+    "upper_mhz": 2450.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位",
+      "業餘"
+    ],
+    "footnotes": [
+      "2300-2400 WRC-07 決 議 可 供",
+      "在次要條件下使用",
+      "線主副機使用",
+      "條件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 289
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2450.0,
+    "upper_mhz": 2483.5,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [
+      "245050 供工、科、醫用設備使",
+      "轉播使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 290
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2483.5,
+    "upper_mhz": 2500.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位",
+      "衛星行動（太空對地球）",
+      "電測定（太空對地球）"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星行動通信",
+      "供IMT-2000衛星通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 291
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2500.0,
+    "upper_mhz": 2520.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [
+      "2500 - 2690 WRC-07 決議可供",
+      "IMT-2000使用",
+      "IMT-2000衛星通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 292
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2520.0,
+    "upper_mhz": 2535.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 293
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2535.0,
+    "upper_mhz": 2655.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "數位語音廣播（非同步衛星）使",
+      "衛星廣播",
+      "用"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星數位語音"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 294
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2655.0,
+    "upper_mhz": 2670.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星廣播",
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 295
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2670.0,
+    "upper_mhz": 2690.0,
+    "unit": "MHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星行動通信"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 296
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2670.0,
+    "upper_mhz": 2690.0,
+    "unit": "MHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星行動（地球對太空）",
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [
+      "WRC-2000 決議可供",
+      "IMT-2000衛星通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 297
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2690.0,
+    "upper_mhz": 2700.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "太空研究（被動式）",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 298
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2700.0,
+    "upper_mhz": 2900.0,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 299
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 2900.0,
+    "upper_mhz": 3100.0,
+    "unit": "MHz",
+    "services": [
+      "無線電助航",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 300
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3100.0,
+    "upper_mhz": 3300.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 301
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3300.0,
+    "upper_mhz": 3400.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "行動",
+      "業餘"
+    ],
+    "footnotes": [
+      "3300-3570 供行動通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 302
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3400.0,
+    "upper_mhz": 3500.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "業餘",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 303
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3500.0,
+    "upper_mhz": 3700.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 304
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 3700.0,
+    "upper_mhz": 4200.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [
+      "3700 - 4200 供公眾通信中繼網路"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 305
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4200.0,
+    "upper_mhz": 4400.0,
+    "unit": "MHz",
+    "services": [
+      "航空行動（R）",
+      "航空電子系統通訊（Wireless",
+      "AvionicsIntra-Communications",
+      "航空無線電助航",
+      "（UWB）之低功率射頻電機在次"
+    ],
+    "footnotes": [
+      "4200 - 4400 WRC-15 決議供無線",
+      "WAIC）使用",
+      "要條件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 306
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4400.0,
+    "upper_mhz": 4500.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 307
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4500.0,
+    "upper_mhz": 4800.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 308
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4800.0,
+    "upper_mhz": 4990.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "政院108年12月5日第3679次",
+      "無線電天文",
+      "進行場域實驗並於110年至111",
+      "年間擇期開放執照申請"
+    ],
+    "footnotes": [
+      "4800-4900 供行動寬頻專網於不",
+      "通信干擾之條件下使用；另依行"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 309
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 4990.0,
+    "upper_mhz": 5000.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 310
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5000.0,
+    "upper_mhz": 5010.0,
+    "unit": "MHz",
+    "services": [
+      "衛星航空行動（航線（R）",
+      "）",
+      "航空無線電助航",
+      "衛星無線電助航（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 311
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5010.0,
+    "upper_mhz": 5030.0,
+    "unit": "MHz",
+    "services": [
+      "衛星航空行動（航線（R）",
+      "）",
+      "航空無線電助航",
+      "衛星無線電助航（太空對地球）",
+      "（太空對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 312
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5030.0,
+    "upper_mhz": 5091.0,
+    "unit": "MHz",
+    "services": [
+      "衛星航空行動（航線（R）",
+      "）",
+      "航空行動（航線（R）",
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 313
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5091.0,
+    "upper_mhz": 5150.0,
+    "unit": "MHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "衛星航空行動（航線（R）",
+      "）",
+      "航空無線電助航",
+      "航空行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 314
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5150.0,
+    "upper_mhz": 5250.0,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "衛星固定（地球對太空）",
+      "行動"
+    ],
+    "footnotes": [
+      "5150 - 5250 供低功率無線資訊",
+      "信干擾之條件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 315
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5250.0,
+    "upper_mhz": 5255.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（主動式）輸設備（",
+      "無線電定位",
+      "之設備須具備動態頻率選擇功能",
+      "太空研究(Dyn",
+      "行動DFS)"
+    ],
+    "footnotes": [
+      "5250 - 5350 供低功率無線資訊傳",
+      "干擾之條件下使用使用本頻段"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 316
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5255.0,
+    "upper_mhz": 5350.0,
+    "unit": "MHz",
+    "services": [
+      "接取（WAS）系統含無線區域網",
+      "衛星地球探測（主動式）",
+      "無線電定位",
+      "太空研究（主動式）",
+      "行動"
+    ],
+    "footnotes": [
+      "路（WLAN）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 317
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5350.0,
+    "upper_mhz": 5460.0,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 318
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5460.0,
+    "upper_mhz": 5470.0,
+    "unit": "MHz",
+    "services": [
+      "無線電助航",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 319
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5470.0,
+    "upper_mhz": 5570.0,
+    "unit": "MHz",
+    "services": [
+      "水上無線電助航",
+      "行動",
+      "衛星地球探測（主動式）",
+      "傳輸設備（U-NII）於忍受合法通",
+      "太空研究（主動式）",
+      "無線電定位",
+      "能(DynamicFrequencySelection"
+    ],
+    "footnotes": [
+      "5470 - 5725 WRC-03 決議供無線",
+      "網路（WLAN）使用",
+      "信干擾之條件下使用使用本頻"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 320
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5570.0,
+    "upper_mhz": 5650.0,
+    "unit": "MHz",
+    "services": [
+      "DFS)",
+      "水上無線電助航",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 321
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5650.0,
+    "upper_mhz": 5725.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "行動",
+      "業餘",
+      "太空研究（深太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 322
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5725.0,
+    "upper_mhz": 5830.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "業餘",
+      "傳輸設備（U-NII）於忍受合法通"
+    ],
+    "footnotes": [
+      "5725 - 5850 供業餘無線電在次要"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 323
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5830.0,
+    "upper_mhz": 5850.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "業餘用其他",
+      "衛星業餘（太空對地球）條件下使"
+    ],
+    "footnotes": [
+      "信干擾之條件下使用",
+      "580075供工、科、醫用設備使",
+      "功率射頻電機在次要使用條件下"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 324
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5850.0,
+    "upper_mhz": 5925.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 325
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 5925.0,
+    "upper_mhz": 6700.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "23dBm以下低功率無線資訊傳",
+      "輸設備（U-NII）等低功率射頻器",
+      "材於不得干擾合法通信且須忍",
+      "後傳（Listen-Before-Talk,LBT)等",
+      "避免干擾機制。但遙控無人機不",
+      "（UWB）之低功率射頻電機於次"
+    ],
+    "footnotes": [
+      "5925 - 6425 供公眾通信中繼網路",
+      "（機/船上地球臺）使用",
+      "受合法通信干擾之條件下使用",
+      "使用上開頻段之器材須具備先聽",
+      "得使用上開頻段。",
+      "要條件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 326
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 6700.0,
+    "upper_mhz": 7075.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "（太",
+      "空對地球）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 327
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7075.0,
+    "upper_mhz": 7145.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 328
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7145.0,
+    "upper_mhz": 7190.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究（深太空）",
+      "（地球對",
+      "太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 329
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7190.0,
+    "upper_mhz": 7235.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（地球對太空）",
+      "固定",
+      "行動",
+      "太空研究（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 330
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7235.0,
+    "upper_mhz": 7250.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（地球對太空）",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 331
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7250.0,
+    "upper_mhz": 7300.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 332
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7300.0,
+    "upper_mhz": 7375.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 333
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7375.0,
+    "upper_mhz": 7450.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星水上行動（太空對地球）"
+    ],
+    "footnotes": [
+      "7392 - 8976 供採用超寬頻技術",
+      "要條件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 334
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7450.0,
+    "upper_mhz": 7550.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "衛星氣象（太空對地球）",
+      "行動",
+      "衛星水上行動（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 335
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7550.0,
+    "upper_mhz": 7750.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星水上行動（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 336
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7750.0,
+    "upper_mhz": 7900.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星氣象（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 337
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 7900.0,
+    "upper_mhz": 8025.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 338
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8025.0,
+    "upper_mhz": 8175.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（太空對地球）",
+      "地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 339
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8175.0,
+    "upper_mhz": 8215.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（太空對地球）",
+      "固定",
+      "衛星固定（地球對太空）",
+      "衛星氣象（地球對太空）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 340
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8215.0,
+    "upper_mhz": 8400.0,
+    "unit": "MHz",
+    "services": [
+      "衛星地球探測（太空對地球）",
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 341
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8400.0,
+    "upper_mhz": 8500.0,
+    "unit": "MHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 342
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8500.0,
+    "upper_mhz": 8550.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 343
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8550.0,
+    "upper_mhz": 8650.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "太空研究（主動式）",
+      "衛星地球探測（主動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 344
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8650.0,
+    "upper_mhz": 8750.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 345
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8750.0,
+    "upper_mhz": 8850.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 346
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 8850.0,
+    "upper_mhz": 9000.0,
+    "unit": "MHz",
+    "services": [
+      "無線電定位",
+      "水上無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 347
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9000.0,
+    "upper_mhz": 9200.0,
+    "unit": "MHz",
+    "services": [
+      "航空無線電助航",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 348
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9200.0,
+    "upper_mhz": 9300.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（主動式）",
+      "無線電定位",
+      "水上無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 349
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9300.0,
+    "upper_mhz": 9500.0,
+    "unit": "GHz",
+    "services": [
+      "無線電助航電助航",
+      "weatherradar及ground-baseradar",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）",
+      "無線電定位"
+    ],
+    "footnotes": [
+      "WRC-07 決議此頻段供航空無線"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 350
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9500.0,
+    "upper_mhz": 9800.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "無線電助航",
+      "太空研究（主動式）",
+      "衛星地球探測（主動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 351
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9800.0,
+    "upper_mhz": 9900.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位探測及太空",
+      "造成干擾",
+      "衛星地球探測",
+      "太空研究",
+      "固定"
+    ],
+    "footnotes": [
+      "WRC-07 決議此頻段供衛星地球"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 352
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 9900.0,
+    "upper_mhz": 10000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（主動式）",
+      "無線電定位",
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 353
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10000.0,
+    "upper_mhz": 10400.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（主動式）",
+      "固定",
+      "行動",
+      "無線電定位",
+      "業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 354
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10400.0,
+    "upper_mhz": 10450.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位",
+      "業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 355
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10450.0,
+    "upper_mhz": 10500.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 356
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10500.0,
+    "upper_mhz": 10550.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 357
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10550.0,
+    "upper_mhz": 10600.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 358
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10600.0,
+    "upper_mhz": 10680.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "固定",
+      "行動",
+      "無線電天文",
+      "太空研究（被動式）",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 359
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10680.0,
+    "upper_mhz": 10700.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 360
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 10700.0,
+    "upper_mhz": 11700.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [
+      "10.70 - 11.70 供公眾通信中繼網",
+      "固定路使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 361
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 11700.0,
+    "upper_mhz": 12200.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "行動",
+      "廣播",
+      "衛星廣播"
+    ],
+    "footnotes": [
+      "11.7 - 12.2 WRC-03 決議亦分配",
+      "固定供衛星固"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 362
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 12200.0,
+    "upper_mhz": 12500.0,
+    "unit": "GHz",
+    "services": [
+      "固定及牆體顯像系統於不得干擾合法",
+      "通信且須忍受合法通信干擾之條",
+      "衛星固定（太空對地球）",
+      "行動",
+      "廣播"
+    ],
+    "footnotes": [
+      "12.4GHz以下供低功率透地雷達",
+      "件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 363
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 12500.0,
+    "upper_mhz": 12750.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星廣播"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 364
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 12750.0,
+    "upper_mhz": 13250.0,
+    "unit": "GHz",
+    "services": [
+      "固定隔地區節目",
+      "衛星固定（地球對太空）"
+    ],
+    "footnotes": [
+      "12.75 - 13.15 供廣播電視業者阻"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 365
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13150.0,
+    "upper_mhz": 13200.0,
+    "unit": "GHz",
+    "services": [
+      "太空研究（深太空）",
+      "（太空對",
+      "地球）"
+    ],
+    "footnotes": [
+      "供廣播電視現場節",
+      "行動目轉播使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 366
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13250.0,
+    "upper_mhz": 13400.0,
+    "unit": "GHz",
+    "services": [
+      "航空無線電助航",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 367
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13400.0,
+    "upper_mhz": 13750.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "衛星地球探測（主動式）",
+      "太空研究",
+      "衛星標準頻率與時間信號",
+      "（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 368
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 13750.0,
+    "upper_mhz": 14000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "無線電定位",
+      "衛星標準頻率與時間信號",
+      "（地球對太空）",
+      "太空研究",
+      "衛星地球探測"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 369
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14000.0,
+    "upper_mhz": 14500.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "無線電助航",
+      "衛星行動（地球對太空）",
+      "太空研究"
+    ],
+    "footnotes": [
+      "WRC-03 決議供 ESVs",
+      "（機/船上地球臺）使用亦決議",
+      "供飛行器上的發射接收站與固定",
+      "衛星通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 370
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14300.0,
+    "upper_mhz": 14400.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星行動（地球對太空）",
+      "衛星無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 371
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14400.0,
+    "upper_mhz": 14470.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星行動（地球對太空）",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 372
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14470.0,
+    "upper_mhz": 14500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星行動（地球對太空）",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 373
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14500.0,
+    "upper_mhz": 14800.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 374
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 14800.0,
+    "upper_mhz": 15350.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "太空研究"
+    ],
+    "footnotes": [
+      "供公眾通信中繼網路使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 375
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15350.0,
+    "upper_mhz": 15400.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 376
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15400.0,
+    "upper_mhz": 15430.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 377
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15430.0,
+    "upper_mhz": 15630.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位（太空對地球",
+      "衛星固定（地球對太空）",
+      "航空無線電助航"
+    ],
+    "footnotes": [
+      "WRC-97 決 議供 衛星 固定通信",
+      "系統）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 378
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15630.0,
+    "upper_mhz": 15700.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "航空無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 379
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 15700.0,
+    "upper_mhz": 16600.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 380
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 16600.0,
+    "upper_mhz": 17100.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "太空研究（深太空）",
+      "（地球對太",
+      "空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 381
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 17100.0,
+    "upper_mhz": 17200.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 382
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 17200.0,
+    "upper_mhz": 17300.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 383
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 17300.0,
+    "upper_mhz": 17700.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 384
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 17700.0,
+    "upper_mhz": 18100.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "（地",
+      "球對太空）",
+      "行動"
+    ],
+    "footnotes": [
+      "17.7 - 19.7 供公眾通信中繼網路",
+      "固定使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 385
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18100.0,
+    "upper_mhz": 18400.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "（地",
+      "球對太空）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 386
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18400.0,
+    "upper_mhz": 18600.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 387
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18600.0,
+    "upper_mhz": 18800.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星地球探測（被動式）",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 388
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 18800.0,
+    "upper_mhz": 19300.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 389
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 19300.0,
+    "upper_mhz": 19700.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "（地",
+      "球對太空）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 390
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 19700.0,
+    "upper_mhz": 20200.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [
+      "WRC-03 決議供高密",
+      "度衛星固定通信（HDFSS）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 391
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 20100.0,
+    "upper_mhz": 20200.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 392
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 20200.0,
+    "upper_mhz": 21200.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "衛星行動（太空對地球）",
+      "衛星標準頻率與時間信號（太",
+      "空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 393
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 21200.0,
+    "upper_mhz": 23600.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "固定",
+      "行動",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [
+      "供公眾通信中繼網路",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 394
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 21400.0,
+    "upper_mhz": 22000.0,
+    "unit": "GHz",
+    "services": [
+      "行動",
+      "衛星廣播"
+    ],
+    "footnotes": [
+      "21.4 - 22.0 WARC-92 決議 HDTV",
+      "固定衛星廣播使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 395
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 22000.0,
+    "upper_mhz": 22210.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 396
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 22210.0,
+    "upper_mhz": 22500.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "固定",
+      "行動",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 397
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 22500.0,
+    "upper_mhz": 22550.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 398
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 22550.0,
+    "upper_mhz": 23150.0,
+    "unit": "GHz",
+    "services": [
+      "衛星與衛星間",
+      "行動",
+      "太空研究（地球對太空）"
+    ],
+    "footnotes": [
+      "22.55 - 23 WARC-92 決議供衛星",
+      "固定通訊使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 399
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 23150.0,
+    "upper_mhz": 23550.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星與衛星間",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 400
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 23550.0,
+    "upper_mhz": 23600.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 401
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 23800.0,
+    "upper_mhz": 24000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 402
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24000.0,
+    "upper_mhz": 24050.0,
+    "unit": "GHz",
+    "services": [
+      "衛星業餘擾之條件下使"
+    ],
+    "footnotes": [
+      "24.1250.125 供工、科、醫用設",
+      "業餘備使用其他",
+      "供低功率射頻電機在次要使用條",
+      "件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 403
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24050.0,
+    "upper_mhz": 24250.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（主動式）"
+    ],
+    "footnotes": [
+      "24.1250.125供工、科、醫用設備",
+      "無線電定位使用其他用途應在忍受其干擾",
+      "業餘之條件下使用本頻段亦分配供",
+      "低功率射頻電機在次要使用條件",
+      "下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 404
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24250.0,
+    "upper_mhz": 24450.0,
+    "unit": "GHz",
+    "services": [
+      "無線電助航24.25",
+      "固定離雷達設備",
+      "其他合法無線電通信且須於忍受",
+      "行動"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星通訊使用",
+      "其干擾之條件下使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 405
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24450.0,
+    "upper_mhz": 24650.0,
+    "unit": "GHz",
+    "services": [
+      "無線電助航24.5",
+      "衛星與衛星間",
+      "行動"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星通訊使用",
+      "固定使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 406
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24650.0,
+    "upper_mhz": 24750.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "衛星與衛星間",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 407
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 24750.0,
+    "upper_mhz": 25250.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 408
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 25250.0,
+    "upper_mhz": 25500.0,
+    "unit": "GHz",
+    "services": [
+      "行動",
+      "衛星與衛星間",
+      "衛星標準頻率與時間信號（地",
+      "球對太空）"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星固定通信",
+      "固定使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 409
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 25500.0,
+    "upper_mhz": 25900.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星與衛星間",
+      "行動",
+      "太空研究（太空對地球）",
+      "衛星標準頻率與時間信號（地",
+      "球對太空）"
+    ],
+    "footnotes": [
+      "供公眾通信中繼網路",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 410
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 27000.0,
+    "upper_mhz": 27500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星與衛星間"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 411
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 27500.0,
+    "upper_mhz": 30000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "固定"
+    ],
+    "footnotes": [
+      "WARC-92 決議供衛星固",
+      "定通信使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 412
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 28500.0,
+    "upper_mhz": 29500.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星地球探測（地球對太空）"
+    ],
+    "footnotes": [
+      "28.45 - 29.1, 29.46 - 30 WRC-03 決",
+      "固定議供高密度衛星",
+      "（HDFSS）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 413
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 29500.0,
+    "upper_mhz": 29900.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "衛星行動（地球對太空）",
+      "衛星地球探測（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 414
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 29900.0,
+    "upper_mhz": 30000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "衛星行動（地球對太空）",
+      "衛星地球探測（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 415
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 30000.0,
+    "upper_mhz": 31000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（地球對太空）",
+      "衛星行動（地球對太空）",
+      "衛星標準頻率與時間信號（太",
+      "空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 416
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 31000.0,
+    "upper_mhz": 31300.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星標準頻率與時間信號（太",
+      "空對地球）",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 417
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 31300.0,
+    "upper_mhz": 31500.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 418
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 31500.0,
+    "upper_mhz": 31800.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 419
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 31800.0,
+    "upper_mhz": 32000.0,
+    "unit": "GHz",
+    "services": [
+      "無線電助航高密度固定通信",
+      "固定",
+      "太空研究（深太空）",
+      "（太空對地",
+      "球）"
+    ],
+    "footnotes": [
+      "31.8 - 33.4 WRC-2000 決議可供"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 420
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 32000.0,
+    "upper_mhz": 32299.999999999996,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "無線電助航",
+      "太空研究（深太空）",
+      "（太空對地",
+      "球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 421
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 32299.999999999996,
+    "upper_mhz": 33000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星與衛星間",
+      "固定",
+      "無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 422
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 33000.0,
+    "upper_mhz": 33400.0,
+    "unit": "GHz",
+    "services": [
+      "無線電助航",
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 423
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 33400.0,
+    "upper_mhz": 34200.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 424
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 34200.0,
+    "upper_mhz": 34700.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "太空研究（深太空）",
+      "（地球對太",
+      "空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 425
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 34700.0,
+    "upper_mhz": 35200.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "太空研究"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 426
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 35200.0,
+    "upper_mhz": 35500.0,
+    "unit": "GHz",
+    "services": [
+      "氣象輔助",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 427
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 35500.0,
+    "upper_mhz": 36000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（主動式）",
+      "氣象輔助",
+      "無線電定位",
+      "太空研究（主動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 428
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 36000.0,
+    "upper_mhz": 37000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "固定",
+      "行動",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 429
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 37000.0,
+    "upper_mhz": 37500.0,
+    "unit": "GHz",
+    "services": [
+      "行動"
+    ],
+    "footnotes": [
+      "37 - 38 WARC-92 決議供太空研",
+      "固定究使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 430
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 37000.0,
+    "upper_mhz": 37400.0,
+    "unit": "GHz",
+    "services": [
+      "用",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [
+      "供公眾通信中繼網路使"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 431
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 37000.0,
+    "upper_mhz": 38000.0,
+    "unit": "GHz",
+    "services": [
+      "行動"
+    ],
+    "footnotes": [
+      "WARC-92 決議供太空研",
+      "究使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 432
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 38300.0,
+    "upper_mhz": 38700.0,
+    "unit": "GHz",
+    "services": [
+      "太空研究（太空對地球）",
+      "衛星地球探測（太空對地球）"
+    ],
+    "footnotes": [
+      "供公眾通信中繼網路",
+      "使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 433
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 38000.0,
+    "upper_mhz": 39500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星地球探測（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 434
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 39500.0,
+    "upper_mhz": 40000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星行動（太空對地球）",
+      "衛星地球探測（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 435
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 40000.0,
+    "upper_mhz": 40500.0,
+    "unit": "GHz",
+    "services": [
+      "固定衛星固定通信"
+    ],
+    "footnotes": [
+      "40 - 40.5 WRC-03 決議供高密度"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 436
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 40500.0,
+    "upper_mhz": 43500.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星行動（太空對地球）",
+      "衛星地球探測（地球對太空）",
+      "太空研究（地球對太空）",
+      "衛星地球探測（太空對地球）"
+    ],
+    "footnotes": [
+      "WRC-2000 決議可供",
+      "高密度固定通信（HDFS）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 437
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 40500.0,
+    "upper_mhz": 42500.0,
+    "unit": "GHz",
+    "services": [
+      "廣播用",
+      "衛星廣播",
+      "陸地行動",
+      "固定",
+      "衛星固定（太空對地球）",
+      "航空行動",
+      "水上行動"
+    ],
+    "footnotes": [
+      "WRC-97 決議供衛星固定通信使"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 438
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 42500.0,
+    "upper_mhz": 43500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 439
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 43500.0,
+    "upper_mhz": 47000.0,
+    "unit": "GHz",
+    "services": [
+      "行動",
+      "衛星行動",
+      "無線電助航",
+      "衛星無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 440
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 47000.0,
+    "upper_mhz": 47200.0,
+    "unit": "GHz",
+    "services": [
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 441
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 47200.0,
+    "upper_mhz": 50200.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 442
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 50200.0,
+    "upper_mhz": 50400.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 443
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 50400.0,
+    "upper_mhz": 51400.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星行動（地球對太空）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 444
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 51400.0,
+    "upper_mhz": 52400.0,
+    "unit": "GHz",
+    "services": [
+      "固定高密度固定通",
+      "衛星固定（地球對太空）",
+      "行動"
+    ],
+    "footnotes": [
+      "51.4 - 52.6 WRC-2000 決議可供"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 445
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 52400.0,
+    "upper_mhz": 52600.0,
+    "unit": "GHz",
+    "services": [
+      "固定"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 446
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 52600.0,
+    "upper_mhz": 54250.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 447
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 54250.0,
+    "upper_mhz": 55780.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "衛星與衛星間",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 448
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 55780.0,
+    "upper_mhz": 59000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）"
+    ],
+    "footnotes": [
+      "WRC-2000 決議可供高",
+      "密度固定通信（HDFS）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 449
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 57000.0,
+    "upper_mhz": 66000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星與衛星間",
+      "行動",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [
+      "供免執照設備使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 450
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 58200.0,
+    "upper_mhz": 59000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "固定",
+      "行動",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 451
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 59000.0,
+    "upper_mhz": 59300.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "太空研究（被動式）",
+      "固定",
+      "衛星與衛星間",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 452
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 59300.0,
+    "upper_mhz": 64000.0,
+    "unit": "GHz",
+    "services": [
+      "固定科、醫用設備使",
+      "衛星與衛星間",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [
+      "61.25 GHz ± 250 MHz 計劃供工、"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 453
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 64000.0,
+    "upper_mhz": 65000.0,
+    "unit": "GHz",
+    "services": [
+      "固定度固定通信（H",
+      "衛星與衛星間",
+      "行動"
+    ],
+    "footnotes": [
+      "64 - 66 WRC-2000 決議可供高密"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 454
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 65000.0,
+    "upper_mhz": 66000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測",
+      "太空研究",
+      "衛星與衛星間",
+      "固定",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 455
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 66000.0,
+    "upper_mhz": 71000.0,
+    "unit": "GHz",
+    "services": [
+      "行動",
+      "衛星行動",
+      "無線電助航",
+      "衛星無線電助航",
+      "衛星與衛星間"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 456
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 71000.0,
+    "upper_mhz": 74000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [
+      "71 - 76 供高速無線傳輸使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 457
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 74000.0,
+    "upper_mhz": 75500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "廣播",
+      "衛星廣播",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [
+      "WARC-92 決議供太空研究使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 458
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 75500.0,
+    "upper_mhz": 76000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "廣播",
+      "衛星廣播",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 459
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 76000.0,
+    "upper_mhz": 77500.0,
+    "unit": "GHz",
+    "services": [
+      "無線電天文設備（SRR）及",
+      "達設備（TankLevelProbing",
+      "無線電定位",
+      "業餘",
+      "衛星業餘",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [
+      "77 - 81 供低功率車輛短距離雷達",
+      "Radar,TLPR）使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 460
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 77500.0,
+    "upper_mhz": 78000.0,
+    "unit": "GHz",
+    "services": [
+      "業餘",
+      "衛星業餘",
+      "無線電定位",
+      "無線電天文",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 461
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 78000.0,
+    "upper_mhz": 79000.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "業餘",
+      "衛星業餘",
+      "太空研究（太空對地球）",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 462
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 79000.0,
+    "upper_mhz": 81000.0,
+    "unit": "GHz",
+    "services": [
+      "無線電天文",
+      "無線電定位",
+      "業餘",
+      "衛星業餘",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 463
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 81000.0,
+    "upper_mhz": 84000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "衛星行動（地球對太空）",
+      "無線電天文",
+      "太空研究（太空對地球）"
+    ],
+    "footnotes": [
+      "81-86 供高速無線傳輸使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 464
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 84000.0,
+    "upper_mhz": 86000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 465
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 86000.0,
+    "upper_mhz": 92000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 466
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 92000.0,
+    "upper_mhz": 94000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "無線電天文",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 467
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 94000.0,
+    "upper_mhz": 94100.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "衛星地球探測（主動式）",
+      "太空研究（主動式）",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 468
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 94100.0,
+    "upper_mhz": 95000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "無線電天文",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 469
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 95000.0,
+    "upper_mhz": 100000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文",
+      "無線電助航",
+      "衛星無線電助航",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 470
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 100000.0,
+    "upper_mhz": 102000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 471
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 102000.0,
+    "upper_mhz": 105000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 472
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 105000.0,
+    "upper_mhz": 109500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 473
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 109500.0,
+    "upper_mhz": 111800.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 474
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 111800.0,
+    "upper_mhz": 114250.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 475
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 114250.0,
+    "upper_mhz": 116000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 476
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 116000.0,
+    "upper_mhz": 119980.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "衛星與衛星間",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 477
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 119980.0,
+    "upper_mhz": 120020.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "衛星與衛星間",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 478
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 120020.0,
+    "upper_mhz": 122250.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "衛星與衛星間",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 479
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 122250.0,
+    "upper_mhz": 123000.0,
+    "unit": "GHz",
+    "services": [
+      "固定科、醫用設備",
+      "衛星與衛星間",
+      "行動",
+      "業餘"
+    ],
+    "footnotes": [
+      "122.5GHz±500MHz 計劃供工、"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 480
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 123000.0,
+    "upper_mhz": 126000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "衛星行動（太空對地球）",
+      "無線電助航",
+      "衛星無線電助航",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 481
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 126000.0,
+    "upper_mhz": 130000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星固定（太空對地球）",
+      "衛星行動（太空對地球）",
+      "無線電助航",
+      "衛星無線電助航",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 482
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 130000.0,
+    "upper_mhz": 134000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（主動式）",
+      "固定",
+      "衛星與衛星間",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 483
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 134000.0,
+    "upper_mhz": 136000.0,
+    "unit": "GHz",
+    "services": [
+      "業餘",
+      "衛星業餘",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 484
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 136000.0,
+    "upper_mhz": 141000.0,
+    "unit": "GHz",
+    "services": [
+      "無線電天文",
+      "無線電定位",
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 485
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 141000.0,
+    "upper_mhz": 148500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 486
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 148500.0,
+    "upper_mhz": 151500.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 487
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 151500.0,
+    "upper_mhz": 155500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 488
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 155500.0,
+    "upper_mhz": 158500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 489
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 158500.0,
+    "upper_mhz": 164000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "衛星行動（太空對地球）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 490
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 164000.0,
+    "upper_mhz": 167000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 491
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 167000.0,
+    "upper_mhz": 168000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "衛星與衛星間",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 492
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 168000.0,
+    "upper_mhz": 170000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "衛星與衛星間",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 493
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 170000.0,
+    "upper_mhz": 174500.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "衛星與衛星間",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 494
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 174500.0,
+    "upper_mhz": 174800.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星與衛星間",
+      "行動"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 495
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 174800.0,
+    "upper_mhz": 182000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "衛星與衛星間",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 496
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 182000.0,
+    "upper_mhz": 185000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 497
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 185000.0,
+    "upper_mhz": 190000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "衛星與衛星間",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 498
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 190000.0,
+    "upper_mhz": 191800.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 499
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 191800.0,
+    "upper_mhz": 200000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星與衛星間",
+      "行動",
+      "衛星行動",
+      "無線電助航",
+      "衛星無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 500
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 200000.0,
+    "upper_mhz": 202000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 501
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 202000.0,
+    "upper_mhz": 209000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 502
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 209000.0,
+    "upper_mhz": 217000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 503
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 217000.0,
+    "upper_mhz": 226000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 504
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 226000.0,
+    "upper_mhz": 231500.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "無線電天文",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 505
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 231500.0,
+    "upper_mhz": 232000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 506
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 232000.0,
+    "upper_mhz": 235000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 507
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 235000.0,
+    "upper_mhz": 238000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "衛星固定（太空對地球）",
+      "太空研究（被動式）"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 508
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 238000.0,
+    "upper_mhz": 240000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（太空對地球）",
+      "行動",
+      "無線電定位",
+      "無線電助航",
+      "衛星無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 509
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 240000.0,
+    "upper_mhz": 241000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "無線電定位"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 510
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 241000.0,
+    "upper_mhz": 248000.0,
+    "unit": "GHz",
+    "services": [
+      "無線電定位",
+      "業餘",
+      "衛星業餘"
+    ],
+    "footnotes": [
+      "245±1 計劃供工、科、醫用設備",
+      "無線電天文使用"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 511
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 248000.0,
+    "upper_mhz": 250000.0,
+    "unit": "GHz",
+    "services": [
+      "業餘",
+      "衛星業餘",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 512
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 250000.0,
+    "upper_mhz": 252000.0,
+    "unit": "GHz",
+    "services": [
+      "衛星地球探測（被動式）",
+      "太空研究（被動式）",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 513
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 252000.0,
+    "upper_mhz": 265000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "行動",
+      "衛星行動（地球對太空）",
+      "無線電天文",
+      "無線電助航",
+      "衛星無線電助航"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 514
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 265000.0,
+    "upper_mhz": 275000.0,
+    "unit": "GHz",
+    "services": [
+      "固定",
+      "衛星固定（地球對太空）",
+      "行動",
+      "無線電天文"
+    ],
+    "footnotes": [],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 515
+  },
+  {
+    "region": "TW",
+    "lower_mhz": 275000.0,
+    "upper_mhz": 3000000.0,
+    "unit": "GHz",
+    "services": [
+      "未分配"
+    ],
+    "footnotes": [
+      "5000使用頻段"
+    ],
+    "source": "中華民國無線電頻率分配表 112年8月修正",
+    "sort_order": 516
+  }
+]

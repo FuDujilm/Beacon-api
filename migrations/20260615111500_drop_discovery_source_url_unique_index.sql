@@ -1,0 +1,1 @@
+DROP INDEX IF EXISTS idx_discovery_exam_events_source_url_unique;
