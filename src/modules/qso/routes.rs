@@ -13,10 +13,12 @@ use uuid::Uuid;
 
 use super::{
     models::{
-        AdifImportRequest, AdifImportResult, DynamicQslLinkRequest, QslLinkResponse, QslPublicPage,
-        QslPublicQuery, QslReceiptRequest, QslReceiptResult, QsoLogItem, QsoLogQuery,
-        QsoLogRequest, QsoLogUpdateRequest, QsoSyncRequest, QsoSyncResult, QuickQsoParseRequest,
-        QuickQsoParseResult,
+        AdifImportRequest, AdifImportResult, DynamicQslLinkRequest, ManualConfirmRequest,
+        QslLinkResponse, QslPublicPage, QslPublicQuery, QslReceiptRequest, QslReceiptResult,
+        QsoConfirmPublicPage, QsoConfirmPublicRequest, QsoConfirmPublicResult, QsoConfirmRequest,
+        QsoConfirmResult, QsoLogItem, QsoLogQuery, QsoLogRequest, QsoLogUpdateRequest,
+        QsoSyncRequest, QsoSyncResult, QuickQsoParseRequest, QuickQsoParseResult,
+        UserNotificationItem,
     },
     service,
 };
@@ -28,9 +30,22 @@ pub fn qso_router() -> Router<AppState> {
         .route("/import/adif", post(import_adif))
         .route("/export/adif", get(export_adif))
         .route("/quick-parse", post(quick_parse_qso))
+        .route("/notifications", get(list_notifications))
         .route("/{id}", patch(update_qso_log).delete(delete_qso_log))
+        .route("/{id}/qso-confirmation", post(confirm_qso_log))
+        .route(
+            "/{id}/qso-confirmation/manual",
+            post(manually_confirm_qso_log),
+        )
+        .route("/{id}/qsl/manual-receipt", post(manually_receive_qsl))
         .route("/{id}/qsl/static-link", post(create_static_qsl_link))
         .route("/qsl/dynamic-link", post(upsert_dynamic_qsl_link))
+}
+
+pub fn qso_confirmation_router() -> Router<AppState> {
+    Router::new()
+        .route("/{token}", get(get_qso_confirmation_page))
+        .route("/{token}/confirm", post(confirm_qso_by_public_link))
 }
 
 pub fn qsl_router() -> Router<AppState> {
@@ -105,6 +120,74 @@ pub(crate) async fn delete_qso_log(
 ) -> ApiResult<Json<ApiResponse<serde_json::Value>>> {
     service::delete_qso_log(&state, user.id, id).await?;
     Ok(Json(ApiResponse::success(serde_json::Value::Null)))
+}
+
+#[utoipa::path(
+    post,
+    path = "/api/v1/qso-logs/{id}/qso-confirmation",
+    security(("bearer_auth" = [])),
+    params(("id" = Uuid, Path, description = "通联日志 ID")),
+    request_body = QsoConfirmRequest,
+    responses((status = 200, description = "确认 QSO 通联", body = ApiResponse<QsoConfirmResult>))
+)]
+pub(crate) async fn confirm_qso_log(
+    State(state): State<AppState>,
+    user: CurrentUser,
+    Path(id): Path<Uuid>,
+    Json(request): Json<QsoConfirmRequest>,
+) -> ApiResult<Json<ApiResponse<QsoConfirmResult>>> {
+    let data = service::confirm_qso_log(&state, user.id, id, request).await?;
+    Ok(Json(ApiResponse::success(data)))
+}
+
+#[utoipa::path(
+    post,
+    path = "/api/v1/qso-logs/{id}/qso-confirmation/manual",
+    security(("bearer_auth" = [])),
+    params(("id" = Uuid, Path, description = "通联日志 ID")),
+    request_body = ManualConfirmRequest,
+    responses((status = 200, description = "手动确认 QSO 通联", body = ApiResponse<QsoLogItem>))
+)]
+pub(crate) async fn manually_confirm_qso_log(
+    State(state): State<AppState>,
+    user: CurrentUser,
+    Path(id): Path<Uuid>,
+    Json(request): Json<ManualConfirmRequest>,
+) -> ApiResult<Json<ApiResponse<QsoLogItem>>> {
+    let data = service::manually_confirm_qso_log(&state, user.id, id, request).await?;
+    Ok(Json(ApiResponse::success(data)))
+}
+
+#[utoipa::path(
+    post,
+    path = "/api/v1/qso-logs/{id}/qsl/manual-receipt",
+    security(("bearer_auth" = [])),
+    params(("id" = Uuid, Path, description = "通联日志 ID")),
+    request_body = ManualConfirmRequest,
+    responses((status = 200, description = "手动标记 QSL 收妥", body = ApiResponse<QsoLogItem>))
+)]
+pub(crate) async fn manually_receive_qsl(
+    State(state): State<AppState>,
+    user: CurrentUser,
+    Path(id): Path<Uuid>,
+    Json(request): Json<ManualConfirmRequest>,
+) -> ApiResult<Json<ApiResponse<QsoLogItem>>> {
+    let data = service::manually_receive_qsl(&state, user.id, id, request).await?;
+    Ok(Json(ApiResponse::success(data)))
+}
+
+#[utoipa::path(
+    get,
+    path = "/api/v1/qso-logs/notifications",
+    security(("bearer_auth" = [])),
+    responses((status = 200, description = "当前用户通知", body = ApiResponse<Vec<UserNotificationItem>>))
+)]
+pub(crate) async fn list_notifications(
+    State(state): State<AppState>,
+    user: CurrentUser,
+) -> ApiResult<Json<ApiResponse<Vec<UserNotificationItem>>>> {
+    let data = service::list_user_notifications(&state, user.id).await?;
+    Ok(Json(ApiResponse::success(data)))
 }
 
 #[utoipa::path(
@@ -260,5 +343,35 @@ pub(crate) async fn confirm_dynamic_qsl(
     Json(request): Json<QslReceiptRequest>,
 ) -> ApiResult<Json<ApiResponse<QslReceiptResult>>> {
     let data = service::confirm_dynamic_qsl(&state, token, request).await?;
+    Ok(Json(ApiResponse::success(data)))
+}
+
+#[utoipa::path(
+    get,
+    path = "/api/v1/qso-confirmations/{token}",
+    params(("token" = String, Path, description = "QSO 确认链接 Token")),
+    responses((status = 200, description = "公开 QSO 确认页面数据", body = ApiResponse<QsoConfirmPublicPage>))
+)]
+pub(crate) async fn get_qso_confirmation_page(
+    State(state): State<AppState>,
+    Path(token): Path<String>,
+) -> ApiResult<Json<ApiResponse<QsoConfirmPublicPage>>> {
+    let data = service::get_qso_confirmation_page(&state, token).await?;
+    Ok(Json(ApiResponse::success(data)))
+}
+
+#[utoipa::path(
+    post,
+    path = "/api/v1/qso-confirmations/{token}/confirm",
+    params(("token" = String, Path, description = "QSO 确认链接 Token")),
+    request_body = QsoConfirmPublicRequest,
+    responses((status = 200, description = "公开 QSO 确认", body = ApiResponse<QsoConfirmPublicResult>))
+)]
+pub(crate) async fn confirm_qso_by_public_link(
+    State(state): State<AppState>,
+    Path(token): Path<String>,
+    Json(request): Json<QsoConfirmPublicRequest>,
+) -> ApiResult<Json<ApiResponse<QsoConfirmPublicResult>>> {
+    let data = service::confirm_qso_by_public_link(&state, token, request).await?;
     Ok(Json(ApiResponse::success(data)))
 }

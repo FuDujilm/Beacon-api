@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import "./styles.css";
 
-if (window.location.pathname === "/" && !parsePublicQslRoute()) {
+if (window.location.pathname === "/" && !parsePublicQslRoute() && !parsePublicQsoRoute()) {
   window.location.replace("/admin/");
 }
 
@@ -133,21 +133,35 @@ type QslRoute = {
   invalidReason?: string;
 };
 
+type QsoRoute = {
+  token: string;
+  apiBaseUrl: string | null;
+  invalidReason?: string;
+};
+
 type QslPublicQsoItem = {
   id: string;
   date_time: string;
   callsign: string;
+  station_callsign: string | null;
   band: string;
   mode: string;
   frequency: string;
   sat_name: string | null;
   prop_mode: string | null;
+  qso_confirm_status: string;
+  qsl_status: string;
 };
 
 type QslPublicPageData = {
   link_type: string;
   verifier_required: boolean;
   items: QslPublicQsoItem[];
+};
+
+type QsoConfirmPublicPageData = {
+  token: string;
+  qso: QslPublicQsoItem;
 };
 
 const contentTypes = [
@@ -166,9 +180,13 @@ type ViewKey = "feed" | "sources" | "review" | "llm" | "audit";
 
 function Root() {
   const publicQslRoute = parsePublicQslRoute();
+  const publicQsoRoute = parsePublicQsoRoute();
 
   if (publicQslRoute) {
     return <PublicQslPage route={publicQslRoute} />;
+  }
+  if (publicQsoRoute) {
+    return <PublicQsoConfirmPage route={publicQsoRoute} />;
   }
 
   return <App />;
@@ -400,6 +418,34 @@ function qslApiUrl(route: QslRoute, suffix = "", query?: URLSearchParams) {
   return queryText ? `${url}?${queryText}` : url;
 }
 
+function parsePublicQsoRoute(): QsoRoute | null {
+  const hash = window.location.hash.replace(/^#/, "");
+  const normalized = hash.startsWith("/#") ? hash.slice(2) : hash;
+  const route = normalized.startsWith("/") ? normalized : `/${normalized}`;
+  const [path, query = ""] = route.split("?");
+  const segments = path.split("/").filter(Boolean);
+  if (segments[0] !== "qso" || segments[1] !== "confirm") return null;
+  const params = new URLSearchParams(query);
+  const token = segments[2]?.trim();
+  if (!token) {
+    return {
+      token: "",
+      apiBaseUrl: params.get("api"),
+      invalidReason: "QSO 确认链接缺少 token，请使用完整链接"
+    };
+  }
+  return {
+    token,
+    apiBaseUrl: params.get("api")
+  };
+}
+
+function qsoConfirmApiUrl(route: QsoRoute, suffix = "") {
+  const base = (route.apiBaseUrl || "/api/v1/").replace(/\/+$/, "");
+  const cleanSuffix = suffix.replace(/^\/+/, "");
+  return `${base}/qso-confirmations/${route.token}${cleanSuffix ? `/${cleanSuffix}` : ""}`;
+}
+
 function PublicQslPage({ route }: { route: QslRoute }) {
   const [verifierCode, setVerifierCode] = useState("");
   const [confirmerCallsign, setConfirmerCallsign] = useState("");
@@ -407,6 +453,7 @@ function PublicQslPage({ route }: { route: QslRoute }) {
   const [data, setData] = useState<QslPublicPageData | null>(null);
   const [loading, setLoading] = useState(false);
   const [confirming, setConfirming] = useState(false);
+  const [receiptDone, setReceiptDone] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -418,7 +465,7 @@ function PublicQslPage({ route }: { route: QslRoute }) {
     }
     setLoading(true);
     setError(null);
-    setMessage(null);
+    if (!receiptDone) setMessage(null);
     try {
       const params = new URLSearchParams();
       if (verifierCode.trim()) params.set("verifier_code", verifierCode.trim());
@@ -428,6 +475,7 @@ function PublicQslPage({ route }: { route: QslRoute }) {
         throw new Error(payload.message || "QSL 链接加载失败");
       }
       setData(payload.data);
+      setReceiptDone(payload.data.items.some((item) => item.qsl_status === "received"));
     } catch (err) {
       setError(err instanceof Error ? friendlyQslError(err.message) : "QSL 链接加载失败");
     } finally {
@@ -437,6 +485,11 @@ function PublicQslPage({ route }: { route: QslRoute }) {
 
   async function confirmReceipt() {
     if (!data || data.items.length === 0) return;
+    const callsign = confirmerCallsign.trim().toUpperCase();
+    if (!callsign) {
+      setError("请输入自己的呼号后再确认收妥");
+      return;
+    }
     setConfirming(true);
     setError(null);
     setMessage(null);
@@ -447,7 +500,7 @@ function PublicQslPage({ route }: { route: QslRoute }) {
         body: JSON.stringify({
           qso_ids: data.items.map((item) => item.id),
           verifier_code: verifierCode.trim() || null,
-          confirmer_callsign: confirmerCallsign.trim() || null,
+          confirmer_callsign: callsign,
           note: note.trim() || null
         })
       });
@@ -455,8 +508,16 @@ function PublicQslPage({ route }: { route: QslRoute }) {
       if (!response.ok || payload.code !== 0) {
         throw new Error(payload.message || "确认失败");
       }
-      setMessage(`已确认 ${payload.data.confirmed} 条 QSL 收妥`);
-      await load();
+      setReceiptDone(true);
+      setData({
+        ...data,
+        items: data.items.map((item) => ({ ...item, qsl_status: "received" }))
+      });
+      setMessage(
+        payload.data.confirmed > 0
+          ? `已记录 ${payload.data.confirmed} 条 QSL 卡片收妥`
+          : "该 QSL 卡片此前已经收妥，无需重复提交"
+      );
     } catch (err) {
       setError(err instanceof Error ? friendlyQslError(err.message) : "确认失败");
     } finally {
@@ -469,6 +530,7 @@ function PublicQslPage({ route }: { route: QslRoute }) {
   }, [route.linkType, route.token, route.apiBaseUrl]);
 
   const needsVerifier = data?.verifier_required === true;
+  const senderCallsign = data?.items.find((item) => item.station_callsign)?.station_callsign ?? "未填写";
 
   return (
     <main className="publicShell">
@@ -478,7 +540,17 @@ function PublicQslPage({ route }: { route: QslRoute }) {
           <span>Beacon QSL</span>
         </div>
         <h1>QSL 收妥确认</h1>
-        <p>{route.linkType === "dynamic" ? "动态 QSL 链接" : "静态 QSL 链接"}，请核对通联信息后确认。</p>
+        <p>
+          {route.linkType === "dynamic" ? "动态 QSL 链接" : "静态 QSL 链接"}
+          ，这是 QSL 卡片收妥登记，不等同于 QSO 通联确认。
+        </p>
+
+        {data && data.items.length > 0 ? (
+          <section className="qslSender">
+            <span>发出 QSL 方呼号</span>
+            <strong>{senderCallsign}</strong>
+          </section>
+        ) : null}
 
         {needsVerifier ? (
           <section className="qslVerifier">
@@ -508,15 +580,27 @@ function PublicQslPage({ route }: { route: QslRoute }) {
           </div>
         ) : null}
 
+        {!loading && receiptDone ? (
+          <div className="qslDone">
+            <strong>QSL 卡片已标记收妥</strong>
+            <span>该操作只更新发出方日志里的 QSL 收妥状态；QSO 通联确认需要通过独立的 QSO 确认流程完成。</span>
+          </div>
+        ) : null}
+
         {!loading && data && data.items.length > 0 ? (
           <>
             <div className="qslList">
               {data.items.map((item) => (
                 <article className="qslCard" key={item.id}>
                   <div>
-                    <strong>{item.callsign || "未知呼号"}</strong>
+                    <strong>QSL 卡片记录</strong>
                     <span>{new Date(item.date_time).toLocaleString()}</span>
                   </div>
+                  <small>
+                    发出方 {item.station_callsign || "未填写"} / QSO{" "}
+                    {item.qso_confirm_status === "confirmed" ? "已确认" : "未确认"} / QSL{" "}
+                    {item.qsl_status === "received" ? "已收妥" : "待收妥"}
+                  </small>
                   <div className="tagList">
                     {item.band ? <span className="tagPill">{item.band}</span> : null}
                     {item.mode ? <span className="tagPill">{item.mode}</span> : null}
@@ -527,13 +611,13 @@ function PublicQslPage({ route }: { route: QslRoute }) {
                 </article>
               ))}
             </div>
-            <section className="formPanel qslForm">
+            {!receiptDone ? <section className="formPanel qslForm">
               <label>
-                确认方呼号（可选）
+                我的呼号（收妥方）
                 <input
                   value={confirmerCallsign}
                   onChange={(event) => setConfirmerCallsign(event.target.value.toUpperCase())}
-                  placeholder="例如 BD8EPN"
+                  placeholder="例如 BA4QBQ"
                 />
               </label>
               <label>
@@ -543,12 +627,12 @@ function PublicQslPage({ route }: { route: QslRoute }) {
               <button
                 className="primaryButton"
                 onClick={confirmReceipt}
-                disabled={confirming}
+                disabled={confirming || !confirmerCallsign.trim()}
                 type="button"
               >
-                {confirming ? "确认中..." : `确认 ${data.items.length} 条 QSL 收妥`}
+                {confirming ? "提交中..." : `登记 ${data.items.length} 条 QSL 卡片收妥`}
               </button>
-            </section>
+            </section> : null}
           </>
         ) : null}
       </section>
@@ -560,6 +644,138 @@ function friendlyQslError(message: string) {
   if (message.includes("验证码")) return "验证码不正确或已过期，请联系对方重新生成";
   if (message.includes("不存在") || message.includes("404")) return "QSL 链接不存在或已失效";
   return message;
+}
+
+function PublicQsoConfirmPage({ route }: { route: QsoRoute }) {
+  const [confirmerCallsign, setConfirmerCallsign] = useState("");
+  const [note, setNote] = useState("");
+  const [data, setData] = useState<QsoConfirmPublicPageData | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [confirming, setConfirming] = useState(false);
+  const [confirmed, setConfirmed] = useState(false);
+  const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function load() {
+    if (route.invalidReason) {
+      setError(route.invalidReason);
+      setData(null);
+      return;
+    }
+    setLoading(true);
+    setError(null);
+    try {
+      const response = await fetch(qsoConfirmApiUrl(route));
+      const payload = (await response.json()) as ApiResponse<QsoConfirmPublicPageData>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "QSO 确认链接加载失败");
+      }
+      setData(payload.data);
+      setConfirmerCallsign(payload.data.qso.callsign || "");
+    } catch (err) {
+      const text = err instanceof Error ? err.message : "QSO 确认链接加载失败";
+      setError(text.includes("不存在") || text.includes("404") ? "QSO 确认链接不存在或已失效" : text);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function confirmQso() {
+    const callsign = confirmerCallsign.trim().toUpperCase();
+    if (!callsign) {
+      setError("请输入自己的呼号后再确认");
+      return;
+    }
+    setConfirming(true);
+    setError(null);
+    setMessage(null);
+    try {
+      const response = await fetch(qsoConfirmApiUrl(route, "confirm"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          confirmer_callsign: callsign,
+          note: note.trim() || null
+        })
+      });
+      const payload = (await response.json()) as ApiResponse<{ confirmed: boolean }>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "确认失败");
+      }
+      setConfirmed(true);
+      setMessage("QSO 通联已确认");
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "确认失败");
+    } finally {
+      setConfirming(false);
+    }
+  }
+
+  useEffect(() => {
+    load();
+  }, [route.token, route.apiBaseUrl]);
+
+  const qso = data?.qso;
+
+  return (
+    <main className="publicShell">
+      <section className="publicPanel">
+        <div className="authBrand">
+          <ShieldCheck size={28} />
+          <span>Beacon QSO</span>
+        </div>
+        <h1>QSO 通联确认</h1>
+        <p>请核对时间、频段、频率和模式。确认后，发起方日志会标记为 QSO 已确认。</p>
+
+        {message ? <div className="notice">{message}</div> : null}
+        {error ? <div className="error">{error}</div> : null}
+        {loading ? <div className="emptyState">加载中...</div> : null}
+
+        {!loading && qso ? (
+          <>
+            <article className="qslCard">
+              <div>
+                <strong>通联记录</strong>
+                <span>{new Date(qso.date_time).toLocaleString()}</span>
+              </div>
+              <small>发起方 {qso.station_callsign || "未填写"} / 对方 {qso.callsign}</small>
+              <div className="tagList">
+                {qso.band ? <span className="tagPill">{qso.band}</span> : null}
+                {qso.mode ? <span className="tagPill">{qso.mode}</span> : null}
+                {qso.frequency ? <span className="tagPill">{qso.frequency}</span> : null}
+                {qso.prop_mode ? <span className="tagPill">{qso.prop_mode}</span> : null}
+                {qso.sat_name ? <span className="tagPill">{qso.sat_name}</span> : null}
+              </div>
+            </article>
+            {!confirmed ? (
+              <section className="formPanel qslForm">
+                <label>
+                  我的呼号
+                  <input
+                    value={confirmerCallsign}
+                    onChange={(event) => setConfirmerCallsign(event.target.value.toUpperCase())}
+                    placeholder="例如 BA4QBQ"
+                  />
+                </label>
+                <label>
+                  备注（可选）
+                  <input value={note} onChange={(event) => setNote(event.target.value)} />
+                </label>
+                <button
+                  className="primaryButton"
+                  onClick={confirmQso}
+                  disabled={confirming || !confirmerCallsign.trim()}
+                  type="button"
+                >
+                  {confirming ? "确认中..." : "确认 QSO 通联"}
+                </button>
+              </section>
+            ) : null}
+          </>
+        ) : null}
+      </section>
+    </main>
+  );
 }
 
 function FeedView() {

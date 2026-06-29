@@ -29,6 +29,10 @@ pub fn build_router(state: AppState) -> Router {
             modules::frequency::routes::public_router(),
         )
         .nest("/api/v1/qso-logs", modules::qso::routes::qso_router())
+        .nest(
+            "/api/v1/qso-confirmations",
+            modules::qso::routes::qso_confirmation_router(),
+        )
         .nest("/api/v1/qsl", modules::qso::routes::qsl_router())
         .nest(
             "/api/v1/satellites",

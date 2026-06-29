@@ -531,6 +531,38 @@ td small {
   gap: 10px;
 }
 
+.qslSender,
+.qslDone {
+  background: #f8fafc;
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  padding: 14px;
+}
+
+.qslSender span,
+.qslDone span {
+  color: #687789;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.qslSender strong,
+.qslDone strong {
+  color: #1f2937;
+  font-size: 18px;
+}
+
+.qslDone {
+  background: #edf7ed;
+  border-color: #b7dfb9;
+}
+
+.qslDone strong {
+  color: #236b2e;
+}
+
 .qslCard {
   background: #ffffff;
   border: 1px solid #d9e0ea;
@@ -555,6 +587,12 @@ td small {
 .qslCard span {
   color: #687789;
   font-size: 13px;
+}
+
+.qslCard small {
+  color: #687789;
+  display: block;
+  font-weight: 650;
 }
 
 .qslForm {
