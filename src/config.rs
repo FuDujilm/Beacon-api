@@ -5,7 +5,11 @@ use std::{env, time::Duration};
 pub struct Config {
     pub database_url: String,
     pub server_addr: String,
-    pub admin_bootstrap_token: Option<String>,
+    pub oauth_base_url: String,
+    pub oauth_client_id: Option<String>,
+    pub oauth_client_secret: Option<String>,
+    pub oauth_redirect_uri: Option<String>,
+    pub admin_min_security_level: i32,
     pub crawler_timeout: Duration,
     pub crawler_max_bytes: usize,
     pub llm_api_base_url: String,
@@ -25,9 +29,21 @@ impl Config {
         Ok(Self {
             database_url: env::var("DATABASE_URL").context("DATABASE_URL 未配置")?,
             server_addr: env::var("SERVER_ADDR").unwrap_or_else(|_| "0.0.0.0:3002".to_string()),
-            admin_bootstrap_token: env::var("ADMIN_BOOTSTRAP_TOKEN")
+            oauth_base_url: env::var("OAUTH_BASE_URL")
+                .unwrap_or_else(|_| "https://oauth.mzyd.work".to_string())
+                .trim_end_matches('/')
+                .to_string(),
+            oauth_client_id: env::var("OAUTH_CLIENT_ID").ok().filter(|v| !v.is_empty()),
+            oauth_client_secret: env::var("OAUTH_CLIENT_SECRET")
                 .ok()
                 .filter(|v| !v.is_empty()),
+            oauth_redirect_uri: env::var("OAUTH_REDIRECT_URI")
+                .ok()
+                .filter(|v| !v.is_empty()),
+            admin_min_security_level: env::var("ADMIN_MIN_SECURITY_LEVEL")
+                .ok()
+                .and_then(|v| v.parse().ok())
+                .unwrap_or(3),
             crawler_timeout: Duration::from_secs(
                 env::var("CRAWLER_TIMEOUT_SECONDS")
                     .ok()

@@ -28,6 +28,7 @@ CREATE TABLE IF NOT EXISTS qsl_dynamic_links (
     user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
     token TEXT NOT NULL UNIQUE,
     verifier_code_hash TEXT,
+    verifier_code_expires_at TIMESTAMPTZ,
     verifier_required BOOLEAN NOT NULL DEFAULT FALSE,
     is_active BOOLEAN NOT NULL DEFAULT TRUE,
     created_at TIMESTAMPTZ NOT NULL DEFAULT now(),

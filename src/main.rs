@@ -9,7 +9,7 @@ mod response;
 
 use anyhow::Context;
 use config::Config;
-use db::connect_pool;
+use db::{connect_pool, prepare_database};
 use std::sync::Arc;
 use tokio::net::TcpListener;
 use tracing_subscriber::{layer::SubscriberExt, util::SubscriberInitExt};
@@ -28,6 +28,9 @@ async fn main() -> anyhow::Result<()> {
 
     let config = Arc::new(Config::from_env()?);
     let pool = connect_pool(&config.database_url).await?;
+    prepare_database(&pool)
+        .await
+        .context("failed to prepare database schema")?;
     let state = app::AppState {
         pool,
         config: config.clone(),

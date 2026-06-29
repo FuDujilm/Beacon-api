@@ -1,7 +1,20 @@
 import { StrictMode, useEffect, useMemo, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { Clock3, Database, FileCheck2, RefreshCw, Search, ShieldCheck, Trash2 } from "lucide-react";
+import {
+  Clock3,
+  Database,
+  FileCheck2,
+  LogOut,
+  RefreshCw,
+  Search,
+  ShieldCheck,
+  Trash2
+} from "lucide-react";
 import "./styles.css";
+
+if (window.location.pathname === "/" && !parsePublicQslRoute()) {
+  window.location.replace("/admin/");
+}
 
 type FeedItem = {
   id: string;
@@ -89,6 +102,54 @@ type TestLlmResult = {
   summary: string | null;
 };
 
+type AdminAuthConfig = {
+  oauth_base_url: string;
+  client_id: string;
+  redirect_uri: string | null;
+  scopes: string[];
+  min_security_level: number;
+};
+
+type AdminUser = {
+  sub: string;
+  email: string | null;
+  name: string | null;
+  avatar_url: string | null;
+  picture: string | null;
+  security_level: number;
+};
+
+type AdminTokenExchange = {
+  access_token: string;
+  token_type: string;
+  expires_in: number | null;
+  user: AdminUser;
+};
+
+type QslRoute = {
+  linkType: "static" | "dynamic";
+  token: string;
+  apiBaseUrl: string | null;
+  invalidReason?: string;
+};
+
+type QslPublicQsoItem = {
+  id: string;
+  date_time: string;
+  callsign: string;
+  band: string;
+  mode: string;
+  frequency: string;
+  sat_name: string | null;
+  prop_mode: string | null;
+};
+
+type QslPublicPageData = {
+  link_type: string;
+  verifier_required: boolean;
+  items: QslPublicQsoItem[];
+};
+
 const contentTypes = [
   { value: "", label: "全部" },
   { value: "exam_info", label: "考试资讯" },
@@ -98,12 +159,27 @@ const contentTypes = [
   { value: "other", label: "其他" }
 ];
 
-const adminToken = "change-me-admin-token";
+const adminTokenStorageKey = "beacon_admin_access_token";
+const adminStateStorageKey = "beacon_admin_oauth_state";
 
 type ViewKey = "feed" | "sources" | "review" | "llm" | "audit";
 
+function Root() {
+  const publicQslRoute = parsePublicQslRoute();
+
+  if (publicQslRoute) {
+    return <PublicQslPage route={publicQslRoute} />;
+  }
+
+  return <App />;
+}
+
 function App() {
   const [view, setView] = useState<ViewKey>("feed");
+  const [authConfig, setAuthConfig] = useState<AdminAuthConfig | null>(null);
+  const [adminUser, setAdminUser] = useState<AdminUser | null>(null);
+  const [authLoading, setAuthLoading] = useState(true);
+  const [authError, setAuthError] = useState<string | null>(null);
 
   const navItems: Array<{ key: ViewKey; label: string }> = [
     { key: "feed", label: "资讯流" },
@@ -113,12 +189,111 @@ function App() {
     { key: "audit", label: "审计日志" }
   ];
 
+  useEffect(() => {
+    initializeAdminAuth();
+  }, []);
+
+  async function initializeAdminAuth() {
+    setAuthLoading(true);
+    setAuthError(null);
+    try {
+      const config = await loadAdminAuthConfig();
+      setAuthConfig(config);
+      const params = new URLSearchParams(window.location.search);
+      if (window.location.pathname.endsWith("/admin/callback") && params.has("code")) {
+        await completeOidcLogin(config, params);
+        window.history.replaceState({}, document.title, "/admin/");
+        return;
+      }
+
+      const token = localStorage.getItem(adminTokenStorageKey);
+      if (!token) {
+        setAdminUser(null);
+        return;
+      }
+      const user = await loadAdminUser();
+      setAdminUser(user);
+    } catch (err) {
+      localStorage.removeItem(adminTokenStorageKey);
+      setAdminUser(null);
+      setAuthError(err instanceof Error ? err.message : "管理端鉴权失败");
+    } finally {
+      setAuthLoading(false);
+    }
+  }
+
+  async function completeOidcLogin(config: AdminAuthConfig, params: URLSearchParams) {
+    const code = params.get("code") ?? "";
+    const state = params.get("state") ?? "";
+    const expectedState = sessionStorage.getItem(adminStateStorageKey) ?? "";
+    sessionStorage.removeItem(adminStateStorageKey);
+    if (!code || !state || state !== expectedState) {
+      throw new Error("OpenOIDC 回调状态无效，请重新登录");
+    }
+
+    const response = await fetch("/api/v1/admin/auth/exchange", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        code,
+        redirect_uri: adminRedirectUri(config)
+      })
+    });
+    const payload = (await response.json()) as ApiResponse<AdminTokenExchange>;
+    if (!response.ok || payload.code !== 0) {
+      throw new Error(payload.message || "OpenOIDC 登录失败");
+    }
+    localStorage.setItem(adminTokenStorageKey, payload.data.access_token);
+    setAdminUser(payload.data.user);
+  }
+
+  function startLogin() {
+    if (!authConfig) return;
+    const state = randomState();
+    sessionStorage.setItem(adminStateStorageKey, state);
+    const authorizeUrl = new URL(`${authConfig.oauth_base_url}/oauth2/authorize`);
+    authorizeUrl.searchParams.set("client_id", authConfig.client_id);
+    authorizeUrl.searchParams.set("redirect_uri", adminRedirectUri(authConfig));
+    authorizeUrl.searchParams.set("response_type", "code");
+    authorizeUrl.searchParams.set("scope", authConfig.scopes.join(" "));
+    authorizeUrl.searchParams.set("state", state);
+    window.location.assign(authorizeUrl.toString());
+  }
+
+  function logout() {
+    localStorage.removeItem(adminTokenStorageKey);
+    setAdminUser(null);
+  }
+
+  if (authLoading) {
+    return <AuthShell title="正在检查登录状态" description="正在连接 OpenOIDC..." />;
+  }
+
+  if (!adminUser) {
+    return (
+      <AuthShell
+        title="Beacon Admin"
+        description={`进入管理后台需要 OpenOIDC 鉴权，账号信任等级需达到 Lv${
+          authConfig?.min_security_level ?? 3
+        }。`}
+        error={authError}
+        actionLabel="使用 OpenOIDC 登录"
+        onAction={startLogin}
+      />
+    );
+  }
+
   return (
     <main className="shell">
       <aside className="sidebar">
         <div className="brand">
           <ShieldCheck size={22} />
           <span>Beacon Admin</span>
+        </div>
+        <div className="adminProfile">
+          <strong>{adminUser.name || adminUser.email || "已登录账号"}</strong>
+          <span>{adminUser.email || adminUser.sub}</span>
+          <small>信任等级 Lv{adminUser.security_level}</small>
         </div>
         <nav>
           {navItems.map((item) => (
@@ -132,6 +307,10 @@ function App() {
             </button>
           ))}
         </nav>
+        <button className="logoutButton" onClick={logout} type="button">
+          <LogOut size={16} />
+          退出登录
+        </button>
       </aside>
 
       {view === "feed" ? <FeedView /> : null}
@@ -141,6 +320,246 @@ function App() {
       {view === "audit" ? <AuditView /> : null}
     </main>
   );
+}
+
+async function loadAdminAuthConfig() {
+  const response = await fetch("/api/v1/admin/auth/config");
+  const payload = (await response.json()) as ApiResponse<AdminAuthConfig>;
+  if (!response.ok || payload.code !== 0) {
+    throw new Error(payload.message || "OpenOIDC 配置加载失败");
+  }
+  return payload.data;
+}
+
+async function loadAdminUser() {
+  const response = await fetch("/api/v1/admin/auth/me", {
+    headers: adminAuthHeaders()
+  });
+  const payload = (await response.json()) as ApiResponse<AdminUser>;
+  if (!response.ok || payload.code !== 0) {
+    throw new Error(payload.message || "登录状态不可用");
+  }
+  return payload.data;
+}
+
+function adminAuthHeaders(extra?: Record<string, string>): Record<string, string> {
+  return {
+    Authorization: `Bearer ${localStorage.getItem(adminTokenStorageKey) ?? ""}`,
+    ...(extra ?? {})
+  };
+}
+
+function adminRedirectUri(config: AdminAuthConfig) {
+  return config.redirect_uri || `${window.location.origin}/admin/callback`;
+}
+
+function randomState() {
+  const bytes = new Uint8Array(16);
+  window.crypto.getRandomValues(bytes);
+  return Array.from(bytes, (byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
+function parsePublicQslRoute(): QslRoute | null {
+  const hash = window.location.hash.replace(/^#/, "");
+  const normalized = hash.startsWith("/#") ? hash.slice(2) : hash;
+  const route = normalized.startsWith("/") ? normalized : `/${normalized}`;
+  const [path, query = ""] = route.split("?");
+  const segments = path.split("/").filter(Boolean);
+  if (segments[0] !== "qsl") return null;
+  const params = new URLSearchParams(query);
+  const linkType = segments[1];
+  if (linkType !== "static" && linkType !== "dynamic") {
+    return {
+      linkType: "static",
+      token: "",
+      apiBaseUrl: params.get("api"),
+      invalidReason: "QSL 链接格式不完整，请使用完整的二维码或链接"
+    };
+  }
+  const token = segments[2]?.trim();
+  if (!token) {
+    return {
+      linkType,
+      token: "",
+      apiBaseUrl: params.get("api"),
+      invalidReason: "QSL 链接缺少确认 token，请重新扫描二维码"
+    };
+  }
+  return {
+    linkType,
+    token,
+    apiBaseUrl: params.get("api")
+  };
+}
+
+function qslApiUrl(route: QslRoute, suffix = "", query?: URLSearchParams) {
+  const base = (route.apiBaseUrl || "/api/v1/").replace(/\/+$/, "");
+  const cleanSuffix = suffix.replace(/^\/+/, "");
+  const url = `${base}/qsl/${route.linkType}/${route.token}${cleanSuffix ? `/${cleanSuffix}` : ""}`;
+  const queryText = query?.toString();
+  return queryText ? `${url}?${queryText}` : url;
+}
+
+function PublicQslPage({ route }: { route: QslRoute }) {
+  const [verifierCode, setVerifierCode] = useState("");
+  const [confirmerCallsign, setConfirmerCallsign] = useState("");
+  const [note, setNote] = useState("");
+  const [data, setData] = useState<QslPublicPageData | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [confirming, setConfirming] = useState(false);
+  const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function load() {
+    if (route.invalidReason) {
+      setData(null);
+      setError(route.invalidReason);
+      return;
+    }
+    setLoading(true);
+    setError(null);
+    setMessage(null);
+    try {
+      const params = new URLSearchParams();
+      if (verifierCode.trim()) params.set("verifier_code", verifierCode.trim());
+      const response = await fetch(qslApiUrl(route, "", params));
+      const payload = (await response.json()) as ApiResponse<QslPublicPageData>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "QSL 链接加载失败");
+      }
+      setData(payload.data);
+    } catch (err) {
+      setError(err instanceof Error ? friendlyQslError(err.message) : "QSL 链接加载失败");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function confirmReceipt() {
+    if (!data || data.items.length === 0) return;
+    setConfirming(true);
+    setError(null);
+    setMessage(null);
+    try {
+      const response = await fetch(qslApiUrl(route, "receipt"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          qso_ids: data.items.map((item) => item.id),
+          verifier_code: verifierCode.trim() || null,
+          confirmer_callsign: confirmerCallsign.trim() || null,
+          note: note.trim() || null
+        })
+      });
+      const payload = (await response.json()) as ApiResponse<{ confirmed: number }>;
+      if (!response.ok || payload.code !== 0) {
+        throw new Error(payload.message || "确认失败");
+      }
+      setMessage(`已确认 ${payload.data.confirmed} 条 QSL 收妥`);
+      await load();
+    } catch (err) {
+      setError(err instanceof Error ? friendlyQslError(err.message) : "确认失败");
+    } finally {
+      setConfirming(false);
+    }
+  }
+
+  useEffect(() => {
+    load();
+  }, [route.linkType, route.token, route.apiBaseUrl]);
+
+  const needsVerifier = data?.verifier_required === true;
+
+  return (
+    <main className="publicShell">
+      <section className="publicPanel">
+        <div className="authBrand">
+          <ShieldCheck size={28} />
+          <span>Beacon QSL</span>
+        </div>
+        <h1>QSL 收妥确认</h1>
+        <p>{route.linkType === "dynamic" ? "动态 QSL 链接" : "静态 QSL 链接"}，请核对通联信息后确认。</p>
+
+        {needsVerifier ? (
+          <section className="qslVerifier">
+            <label>
+              动态验证码
+              <input
+                value={verifierCode}
+                onChange={(event) => setVerifierCode(event.target.value)}
+                placeholder="请输入对方提供的验证码"
+              />
+            </label>
+            <button className="textButton" onClick={load} disabled={loading} type="button">
+              验证
+            </button>
+          </section>
+        ) : null}
+
+        {message ? <div className="notice">{message}</div> : null}
+        {error ? <div className="error">{error}</div> : null}
+
+        {loading ? <div className="emptyState">加载中...</div> : null}
+
+        {!loading && data && data.items.length === 0 ? (
+          <div className="emptyState">
+            <strong>{needsVerifier ? "请输入验证码查看待确认通联" : "暂无待确认通联"}</strong>
+            <span>如果链接已确认或已失效，请联系对方重新生成。</span>
+          </div>
+        ) : null}
+
+        {!loading && data && data.items.length > 0 ? (
+          <>
+            <div className="qslList">
+              {data.items.map((item) => (
+                <article className="qslCard" key={item.id}>
+                  <div>
+                    <strong>{item.callsign || "未知呼号"}</strong>
+                    <span>{new Date(item.date_time).toLocaleString()}</span>
+                  </div>
+                  <div className="tagList">
+                    {item.band ? <span className="tagPill">{item.band}</span> : null}
+                    {item.mode ? <span className="tagPill">{item.mode}</span> : null}
+                    {item.frequency ? <span className="tagPill">{item.frequency}</span> : null}
+                    {item.prop_mode ? <span className="tagPill">{item.prop_mode}</span> : null}
+                    {item.sat_name ? <span className="tagPill">{item.sat_name}</span> : null}
+                  </div>
+                </article>
+              ))}
+            </div>
+            <section className="formPanel qslForm">
+              <label>
+                确认方呼号（可选）
+                <input
+                  value={confirmerCallsign}
+                  onChange={(event) => setConfirmerCallsign(event.target.value.toUpperCase())}
+                  placeholder="例如 BD8EPN"
+                />
+              </label>
+              <label>
+                备注（可选）
+                <input value={note} onChange={(event) => setNote(event.target.value)} />
+              </label>
+              <button
+                className="primaryButton"
+                onClick={confirmReceipt}
+                disabled={confirming}
+                type="button"
+              >
+                {confirming ? "确认中..." : `确认 ${data.items.length} 条 QSL 收妥`}
+              </button>
+            </section>
+          </>
+        ) : null}
+      </section>
+    </main>
+  );
+}
+
+function friendlyQslError(message: string) {
+  if (message.includes("验证码")) return "验证码不正确或已过期，请联系对方重新生成";
+  if (message.includes("不存在") || message.includes("404")) return "QSL 链接不存在或已失效";
+  return message;
 }
 
 function FeedView() {
@@ -191,7 +610,7 @@ function FeedView() {
   async function loadSourcesForFilter() {
     try {
       const response = await fetch("/api/v1/admin/discovery/exam-sources", {
-        headers: { Authorization: `Bearer ${adminToken}` }
+        headers: adminAuthHeaders()
       });
       const payload = (await response.json()) as ApiResponse<ExamSourceItem[]>;
       if (response.ok && payload.code === 0) {
@@ -213,7 +632,7 @@ function FeedView() {
     try {
       const response = await fetch(`/api/v1/admin/discovery/events/${item.id}`, {
         method: "DELETE",
-        headers: { Authorization: `Bearer ${adminToken}` }
+        headers: adminAuthHeaders()
       });
       const payload = (await response.json()) as ApiResponse<null>;
       if (!response.ok || payload.code !== 0) {
@@ -406,7 +825,7 @@ function SourcesView() {
     setError(null);
     try {
       const response = await fetch("/api/v1/admin/discovery/exam-sources", {
-        headers: { Authorization: `Bearer ${adminToken}` }
+        headers: adminAuthHeaders()
       });
       const payload = (await response.json()) as ApiResponse<ExamSourceItem[]>;
       if (!response.ok || payload.code !== 0) {
@@ -427,7 +846,7 @@ function SourcesView() {
     try {
       const response = await fetch(`/api/v1/admin/discovery/exam-sources/${source.id}/sync`, {
         method: "POST",
-        headers: { Authorization: `Bearer ${adminToken}` }
+        headers: adminAuthHeaders()
       });
       const payload = (await response.json()) as ApiResponse<SyncResult>;
       if (!response.ok || payload.code !== 0) {
@@ -551,7 +970,7 @@ function ReviewView() {
       });
       if (tag.trim()) params.set("tag", tag.trim());
       const response = await fetch(`/api/v1/admin/discovery/events?${params.toString()}`, {
-        headers: { Authorization: `Bearer ${adminToken}` }
+        headers: adminAuthHeaders()
       });
       const payload = (await response.json()) as ApiResponse<PageData<AdminEventItem>>;
       if (!response.ok || payload.code !== 0) {
@@ -574,7 +993,7 @@ function ReviewView() {
       const response = await fetch(`/api/v1/admin/discovery/events/${id}/review`, {
         method: "PATCH",
         headers: {
-          Authorization: `Bearer ${adminToken}`,
+          ...adminAuthHeaders(),
           "Content-Type": "application/json"
         },
         body: JSON.stringify({ review_status: reviewStatus })
@@ -603,7 +1022,7 @@ function ReviewView() {
     try {
       const response = await fetch(`/api/v1/admin/discovery/events/${event.id}`, {
         method: "DELETE",
-        headers: { Authorization: `Bearer ${adminToken}` }
+        headers: adminAuthHeaders()
       });
       const payload = (await response.json()) as ApiResponse<null>;
       if (!response.ok || payload.code !== 0) {
@@ -777,7 +1196,7 @@ function LlmSettingsView() {
     setError(null);
     try {
       const response = await fetch("/api/v1/admin/discovery/settings/llm", {
-        headers: { Authorization: `Bearer ${adminToken}` }
+        headers: adminAuthHeaders()
       });
       const payload = (await response.json()) as ApiResponse<LlmSettings>;
       if (!response.ok || payload.code !== 0) {
@@ -801,7 +1220,7 @@ function LlmSettingsView() {
       const response = await fetch("/api/v1/admin/discovery/settings/llm", {
         method: "PUT",
         headers: {
-          Authorization: `Bearer ${adminToken}`,
+          ...adminAuthHeaders(),
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
@@ -833,7 +1252,7 @@ function LlmSettingsView() {
       const response = await fetch("/api/v1/admin/discovery/settings/llm/test", {
         method: "POST",
         headers: {
-          Authorization: `Bearer ${adminToken}`,
+          ...adminAuthHeaders(),
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
@@ -953,8 +1372,41 @@ function PlaceholderView({
   );
 }
 
+function AuthShell({
+  title,
+  description,
+  error,
+  actionLabel,
+  onAction
+}: {
+  title: string;
+  description: string;
+  error?: string | null;
+  actionLabel?: string;
+  onAction?: () => void;
+}) {
+  return (
+    <main className="authShell">
+      <section className="authPanel">
+        <div className="authBrand">
+          <ShieldCheck size={28} />
+          <span>Beacon Admin</span>
+        </div>
+        <h1>{title}</h1>
+        <p>{description}</p>
+        {error ? <div className="error">{error}</div> : null}
+        {actionLabel && onAction ? (
+          <button className="primaryButton" onClick={onAction} type="button">
+            {actionLabel}
+          </button>
+        ) : null}
+      </section>
+    </main>
+  );
+}
+
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <App />
+    <Root />
   </StrictMode>
 );

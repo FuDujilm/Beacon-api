@@ -69,6 +69,94 @@ nav button.active {
   font-weight: 650;
 }
 
+.adminProfile {
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  display: grid;
+  gap: 3px;
+  margin: 18px 0 6px;
+  padding: 10px;
+}
+
+.adminProfile strong {
+  color: #1f2937;
+  font-size: 14px;
+}
+
+.adminProfile span,
+.adminProfile small {
+  color: #687789;
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.logoutButton {
+  align-items: center;
+  background: transparent;
+  border: 1px solid #dbe3ee;
+  border-radius: 6px;
+  color: #536172;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 18px;
+  padding: 9px 10px;
+  width: 100%;
+}
+
+.logoutButton:hover {
+  background: #f8fafc;
+  color: #1f2937;
+}
+
+.authShell {
+  align-items: center;
+  background: #f5f7fb;
+  display: flex;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.authPanel {
+  background: #ffffff;
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+  box-shadow: 0 18px 55px rgba(15, 23, 42, 0.08);
+  display: grid;
+  gap: 12px;
+  margin: 0 auto;
+  max-width: 430px;
+  padding: 28px;
+  width: 100%;
+}
+
+.authBrand {
+  align-items: center;
+  color: #174f9f;
+  display: flex;
+  font-weight: 750;
+  gap: 10px;
+}
+
+.primaryButton {
+  background: #1f6fd1;
+  border: 0;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+  height: 40px;
+  margin-top: 8px;
+  padding: 0 14px;
+}
+
+.primaryButton:hover {
+  background: #195cad;
+}
+
 .workspace {
   min-width: 0;
   padding: 24px;
@@ -400,6 +488,84 @@ td small {
   max-width: 560px;
 }
 
+.publicShell {
+  align-items: start;
+  background:
+    radial-gradient(circle at top left, rgba(31, 111, 209, 0.12), transparent 34%),
+    #f5f7fb;
+  display: grid;
+  min-height: 100vh;
+  padding: 28px 16px;
+}
+
+.publicPanel {
+  background: #ffffff;
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+  box-shadow: 0 18px 55px rgba(15, 23, 42, 0.08);
+  display: grid;
+  gap: 16px;
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 24px;
+  width: 100%;
+}
+
+.publicPanel > h1 {
+  margin-top: 2px;
+}
+
+.qslVerifier {
+  align-items: end;
+  background: #f8fafc;
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 14px;
+}
+
+.qslList {
+  display: grid;
+  gap: 10px;
+}
+
+.qslCard {
+  background: #ffffff;
+  border: 1px solid #d9e0ea;
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+}
+
+.qslCard > div:first-child {
+  align-items: start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.qslCard strong {
+  color: #1f2937;
+  font-size: 18px;
+}
+
+.qslCard span {
+  color: #687789;
+  font-size: 13px;
+}
+
+.qslForm {
+  margin-top: 0;
+  max-width: none;
+}
+
+.qslForm .primaryButton {
+  width: fit-content;
+}
+
 @media (max-width: 760px) {
   .shell {
     grid-template-columns: 1fr;
@@ -425,5 +591,27 @@ td small {
 
   .metricGrid {
     grid-template-columns: 1fr;
+  }
+
+  .publicShell {
+    padding: 14px;
+  }
+
+  .publicPanel {
+    padding: 18px;
+  }
+
+  .qslVerifier {
+    grid-template-columns: 1fr;
+  }
+
+  .qslVerifier .textButton,
+  .qslForm .primaryButton {
+    width: 100%;
+  }
+
+  .qslCard > div:first-child {
+    display: grid;
+    gap: 4px;
   }
 }
