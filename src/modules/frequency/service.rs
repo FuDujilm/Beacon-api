@@ -59,10 +59,26 @@ pub fn list_allocations(
 
 fn allocations_for_region(region: &str) -> ApiResult<&'static [FrequencyAllocationItem]> {
     match region.to_ascii_uppercase().as_str() {
-        "CN" => load_allocations(&CN_ALLOCATIONS, "CN", include_str!("frequency_allocations_cn.json")),
-        "HK" => load_allocations(&HK_ALLOCATIONS, "HK", include_str!("frequency_allocations_hk.json")),
-        "MO" => load_allocations(&MO_ALLOCATIONS, "MO", include_str!("frequency_allocations_mo.json")),
-        "TW" => load_allocations(&TW_ALLOCATIONS, "TW", include_str!("frequency_allocations_tw.json")),
+        "CN" => load_allocations(
+            &CN_ALLOCATIONS,
+            "CN",
+            include_str!("frequency_allocations_cn.json"),
+        ),
+        "HK" => load_allocations(
+            &HK_ALLOCATIONS,
+            "HK",
+            include_str!("frequency_allocations_hk.json"),
+        ),
+        "MO" => load_allocations(
+            &MO_ALLOCATIONS,
+            "MO",
+            include_str!("frequency_allocations_mo.json"),
+        ),
+        "TW" => load_allocations(
+            &TW_ALLOCATIONS,
+            "TW",
+            include_str!("frequency_allocations_tw.json"),
+        ),
         "ITU3" | "ITU-3" => load_allocations(
             &ITU3_ALLOCATIONS,
             "ITU3",

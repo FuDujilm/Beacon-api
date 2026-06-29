@@ -15,6 +15,10 @@ pub struct AppState {
 pub fn build_router(state: AppState) -> Router {
     let api = Router::new()
         .route("/health", get(health))
+        .nest(
+            "/api/v1/callsigns",
+            modules::callsign::routes::public_router(),
+        )
         .nest("/api/v1/discovery", modules::discovery::public_router())
         .nest(
             "/api/v1/frequency",

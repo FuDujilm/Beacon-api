@@ -4,6 +4,9 @@ use utoipa::{
 };
 
 use crate::{
+    modules::callsign::models::{
+        CallsignLookupResult, CallsignProfile, DxccInfo, QrzLookupRequest,
+    },
     modules::discovery::models::{
         AdminEventItem, ExamSourceItem, FeedDetail, FeedItem, LlmSettingsResponse,
         ReviewEventRequest, SyncResult, TestLlmRequest, TestLlmResponse, UpdateLlmSettingsRequest,
@@ -32,6 +35,8 @@ use crate::{
         crate::modules::discovery::routes::update_llm_settings,
         crate::modules::discovery::routes::test_llm_settings,
         crate::modules::discovery::routes::sync_source,
+        crate::modules::callsign::routes::lookup_callsign,
+        crate::modules::callsign::routes::lookup_qrz,
         crate::modules::frequency::routes::list_allocations,
         crate::modules::satellite::routes::list_satellites,
         crate::modules::satellite::routes::list_satellite_updates,
@@ -50,6 +55,10 @@ use crate::{
         TestLlmRequest,
         TestLlmResponse,
         SyncResult,
+        CallsignProfile,
+        CallsignLookupResult,
+        DxccInfo,
+        QrzLookupRequest,
         FrequencyAllocationItem,
         SatelliteItem,
         SatelliteDetail,
@@ -67,6 +76,7 @@ use crate::{
         ApiResponse<Vec<ExamSourceItem>>,
         ApiResponse<SyncResult>,
         ApiResponse<SatelliteSyncResult>,
+        ApiResponse<CallsignLookupResult>,
         ApiResponse<Option<SatelliteSyncStatus>>,
         PageData<FeedItem>,
         PageData<FrequencyAllocationItem>,
